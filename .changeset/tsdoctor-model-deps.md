@@ -1,0 +1,9 @@
+---
+"@tsdoctor/model": patch
+---
+
+## Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/kit | dependency | updated | 0.20.0 | 0.21.0 |
