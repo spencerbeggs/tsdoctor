@@ -1,6 +1,6 @@
 {
 	"name": "@tsdoctor/pnpm-plugin-tsdoctor",
-	"version": "0.2.7",
+	"version": "0.2.8",
 	"private": true,
 	"description": "pnpm config dependency serving the rspress and vitepress catalogs: each tsdoctor adapter at its current release plus the framework versions it peers on.",
 	"keywords": [
