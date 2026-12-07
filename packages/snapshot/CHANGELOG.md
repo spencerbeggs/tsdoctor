@@ -1,5 +1,21 @@
 # @tsdoctor/snapshot
 
+## 0.8.3
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/kit | dependency | updated | 0.19.0 | 0.20.0 |
+
+[#490][#490]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#490]: https://github.com/spencerbeggs/tsdoctor/pull/490
+
 ## 0.8.2
 
 ### Dependencies

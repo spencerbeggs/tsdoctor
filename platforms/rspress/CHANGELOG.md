@@ -1,5 +1,37 @@
 # rspress-plugin-api-extractor
 
+## 0.21.19
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/commands | dependency | updated | 0.25.0 | 0.26.0 |
+| @effected/config-file | dependency | updated | 0.38.0 | 0.39.0 |
+| @effected/files | dependency | updated | 0.11.0 | 0.12.0 |
+| @effected/kit | dependency | updated | 0.19.0 | 0.20.0 |
+| @effected/markdown | dependency | updated | 0.37.0 | 0.38.0 |
+| @effected/npm | dependency | updated | 0.37.1 | 0.37.2 |
+| @effected/package-json | dependency | updated | 0.35.1 | 0.35.2 |
+| @effected/pnpm | dependency | updated | 0.4.1 | 0.4.2 |
+| @effected/xdg | dependency | updated | 0.31.0 | 0.32.0 |
+| @effected/yaml | dependency | updated | 0.33.0 | 0.34.0 |
+| @tsdoctor/bundle | dependency | updated | 0.10.2 | 0.10.3 |
+| @tsdoctor/model | dependency | updated | 0.11.2 | 0.11.3 |
+| @tsdoctor/pages | dependency | updated | 0.6.2 | 0.6.3 |
+| @tsdoctor/registry | dependency | updated | 0.8.2 | 0.8.3 |
+| @tsdoctor/snapshot | dependency | updated | 0.8.2 | 0.8.3 |
+| @tsdoctor/vfs | dependency | updated | 0.8.2 | 0.8.3 |
+| prettier | dependency | updated | ^3.10.1 | ^3.10.2 |
+
+[#490][#490]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#490]: https://github.com/spencerbeggs/tsdoctor/pull/490
+
 ## 0.21.18
 
 ### Dependencies
