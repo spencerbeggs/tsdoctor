@@ -1,5 +1,27 @@
 # vitepress-plugin-api-extractor
 
+## 0.6.19
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effect/platform-node | dependency | updated | 4.2.0 | 4.2.1 |
+| @effected/kit | dependency | updated | 0.20.0 | 0.21.0 |
+| @tsdoctor/model | dependency | updated | 0.11.3 | 0.11.4 |
+| @tsdoctor/pages | dependency | updated | 0.6.3 | 0.6.4 |
+| @tsdoctor/registry | dependency | updated | 0.8.3 | 0.8.4 |
+| @tsdoctor/vfs | dependency | updated | 0.8.3 | 0.8.4 |
+| effect | dependency | updated | 4.2.0 | 4.2.1 |
+
+[#493][#493]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#493]: https://github.com/spencerbeggs/tsdoctor/pull/493
+
 ## 0.6.18
 
 ### Dependencies
