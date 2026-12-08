@@ -43,7 +43,7 @@
 		"@effected/memfs": "catalog:effected",
 		"@effected/tsconfig-json": "catalog:effected",
 		"@effected/walker": "catalog:effected",
-		"@shikijs/twoslash": "^4.6.0",
+		"@shikijs/twoslash": "^4.6.1",
 		"@types/node": "catalog:effected",
 		"@typescript/vfs": "^1.6.6",
 		"effect": "catalog:effected",
