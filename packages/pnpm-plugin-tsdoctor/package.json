@@ -1,6 +1,6 @@
 {
 	"name": "@tsdoctor/pnpm-plugin-tsdoctor",
-	"version": "0.2.7",
+	"version": "0.2.10",
 	"private": true,
 	"description": "pnpm config dependency serving the rspress and vitepress catalogs: each tsdoctor adapter at its current release plus the framework versions it peers on.",
 	"keywords": [
@@ -46,7 +46,7 @@
 		"@effected/plugin": "catalog:effected",
 		"@types/node": "catalog:effected",
 		"effect": "catalog:effected",
-		"rolldown-pnpm-config": "^4.2.4",
+		"rolldown-pnpm-config": "^4.2.6",
 		"typescript": "catalog:effected"
 	},
 	"engines": {

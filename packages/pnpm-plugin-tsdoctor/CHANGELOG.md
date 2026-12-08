@@ -1,5 +1,53 @@
 # @tsdoctor/pnpm-plugin-tsdoctor
 
+## 0.2.10
+
+### Maintenance
+
+#### Updates 1 catalog:rspress version
+
+- `rspress-plugin-api-extractor` ^0.21.21 -> ^0.21.22 (peer ^0.21.0)
+
+#### Updates 1 catalog:vitepress version
+
+- `vitepress-plugin-api-extractor` ^0.6.20 -> ^0.6.21 (peer ^0.6.0)
+
+### Thanks
+
+Thanks to [@spencerbeggs\[bot\]](<[@spencerbeggs[bot]](https://github.com/spencerbeggs%5Bbot%5D)>) for their contributions!
+
+## 0.2.9
+
+### Maintenance
+
+#### Updates 1 catalog:rspress version
+
+- `rspress-plugin-api-extractor` ^0.21.20 -> ^0.21.21 (peer ^0.21.0)
+
+#### Updates 1 catalog:vitepress version
+
+- `vitepress-plugin-api-extractor` ^0.6.19 -> ^0.6.20 (peer ^0.6.0)
+
+### Thanks
+
+Thanks to [@spencerbeggs\[bot\]](<[@spencerbeggs[bot]](https://github.com/spencerbeggs%5Bbot%5D)>) for their contributions!
+
+## 0.2.8
+
+### Maintenance
+
+#### Updates 1 catalog:rspress version
+
+- `rspress-plugin-api-extractor` ^0.21.19 -> ^0.21.20 (peer ^0.21.0)
+
+#### Updates 1 catalog:vitepress version
+
+- `vitepress-plugin-api-extractor` ^0.6.18 -> ^0.6.19 (peer ^0.6.0)
+
+### Thanks
+
+Thanks to [@spencerbeggs\[bot\]](<[@spencerbeggs[bot]](https://github.com/spencerbeggs%5Bbot%5D)>) for their contributions!
+
 ## 0.2.7
 
 ### Maintenance

@@ -1,5 +1,75 @@
 # rspress-plugin-api-extractor
 
+## 0.21.22
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @shikijs/twoslash | dependency | updated | ^4.6.0 | ^4.6.1 |
+| shiki | dependency | updated | ^4.6.0 | ^4.6.1 |
+
+[#497][#497]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#497]: https://github.com/spencerbeggs/tsdoctor/pull/497
+
+## 0.21.21
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/config-file | dependency | updated | 0.39.0 | 0.40.0 |
+| @effected/files | dependency | updated | 0.12.0 | 0.13.0 |
+| @effected/kit | dependency | updated | 0.21.0 | 0.22.0 |
+| @effected/memfs | dependency | updated | 0.32.0 | 0.33.0 |
+| @effected/npm | dependency | updated | 0.37.2 | 0.38.0 |
+| @effected/package-json | dependency | updated | 0.35.2 | 0.35.3 |
+| @effected/pnpm | dependency | updated | 0.4.2 | 0.5.0 |
+| @effected/source | dependency | updated | 0.5.0 | 0.5.1 |
+| @effected/xdg | dependency | updated | 0.32.0 | 0.33.0 |
+| @tsdoctor/bundle | dependency | updated | 0.10.3 | 0.10.4 |
+| @tsdoctor/model | dependency | updated | 0.11.4 | 0.11.5 |
+| @tsdoctor/pages | dependency | updated | 0.6.4 | 0.6.5 |
+| @tsdoctor/registry | dependency | updated | 0.8.4 | 0.8.5 |
+| @tsdoctor/snapshot | dependency | updated | 0.8.4 | 0.8.5 |
+| @tsdoctor/vfs | dependency | updated | 0.8.4 | 0.8.5 |
+
+[#495][#495]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#495]: https://github.com/spencerbeggs/tsdoctor/pull/495
+
+## 0.21.20
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effect/platform-node | dependency | updated | 4.2.0 | 4.2.1 |
+| @effected/kit | dependency | updated | 0.20.0 | 0.21.0 |
+| @tsdoctor/model | dependency | updated | 0.11.3 | 0.11.4 |
+| @tsdoctor/pages | dependency | updated | 0.6.3 | 0.6.4 |
+| @tsdoctor/registry | dependency | updated | 0.8.3 | 0.8.4 |
+| @tsdoctor/snapshot | dependency | updated | 0.8.3 | 0.8.4 |
+| @tsdoctor/vfs | dependency | updated | 0.8.3 | 0.8.4 |
+| effect | dependency | updated | 4.2.0 | 4.2.1 |
+
+[#493][#493]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#493]: https://github.com/spencerbeggs/tsdoctor/pull/493
+
 ## 0.21.19
 
 ### Dependencies

@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-08
+
+* Updated The tsdoctor monorepo workspace
+* Updated Vendored reference repos under .repos/
+
 ## 2026-12-03
 
 * Updated Effect v4 only

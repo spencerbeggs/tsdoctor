@@ -1,6 +1,6 @@
 {
 	"name": "vitepress-plugin-api-extractor",
-	"version": "0.6.18",
+	"version": "0.6.21",
 	"private": true,
 	"description": "VitePress adapter for generating API documentation from TypeScript API Extractor models: markdown pages over the @tsdoctor/pages IR, a sidebar from its navigation tree, and Twoslash type-checking over the same virtual file system the RSPress plugin resolves.",
 	"keywords": ["vitepress", "plugin", "api-extractor", "documentation", "typescript", "twoslash"],
@@ -61,7 +61,7 @@
 		"@effected/xdg": "catalog:effected:exact",
 		"@effected/yaml": "catalog:effected:exact",
 		"@microsoft/api-extractor-model": "catalog:effected",
-		"@shikijs/twoslash": "^4.6.0",
+		"@shikijs/twoslash": "^4.6.1",
 		"@shikijs/vitepress-twoslash": "^4.4.3",
 		"@tsdoctor/bundle": "workspace:*",
 		"@tsdoctor/model": "workspace:*",
@@ -70,7 +70,7 @@
 		"@tsdoctor/seo": "workspace:*",
 		"@tsdoctor/vfs": "workspace:*",
 		"effect": "catalog:effected:exact",
-		"shiki": "^4.6.0",
+		"shiki": "^4.6.1",
 		"typescript": "^6.0.3"
 	},
 	"devDependencies": {

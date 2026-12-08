@@ -7,11 +7,11 @@ resource: ../..
 tags: [architecture, dx, ci, release, compat]
 generated:
   by: okfit/claude-code
-  at: 2026-12-03T05:53:00Z
+  at: 2026-12-08T19:56:57Z
 status: stable
 x-okfit-integrity:
   generated:
-    body: d5489a7a88dff945
+    body: c55f4c152b33254b
 ---
 
 # The tsdoctor monorepo workspace
@@ -63,7 +63,7 @@ to load built output.
 ## Effect-TS foundation and the `@effected` catalogs
 
 Everything in `packages/*` and `platforms/*` runs on Effect v4
-(`effect@4.2.0` per `.repos/config.json`'s pin), never Effect v3 —
+(`effect@4.2.1` per `.repos/config.json`'s pin), never Effect v3 —
 see [`../decisions/effect-v4-only.md`](../decisions/effect-v4-only.md).
 
 `@effected/*` packages are distributed through the
