@@ -1,5 +1,22 @@
 # rspress-plugin-api-extractor
 
+## 0.21.22
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @shikijs/twoslash | dependency | updated | ^4.6.0 | ^4.6.1 |
+| shiki | dependency | updated | ^4.6.0 | ^4.6.1 |
+
+[#497][#497]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#497]: https://github.com/spencerbeggs/tsdoctor/pull/497
+
 ## 0.21.21
 
 ### Dependencies
