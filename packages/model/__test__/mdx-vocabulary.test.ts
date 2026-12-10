@@ -1,4 +1,5 @@
 import {
+	Heading,
 	Markdown,
 	MdxJsxAttribute,
 	MdxJsxAttributeValueExpression,
@@ -53,6 +54,16 @@ describe("MDX vocabulary (proof consumer)", () => {
 		});
 		const mdx = Result.getOrThrow(Markdown.stringifyResult(root));
 		expect(mdx).toBe("plain {braces} stay literal\n");
+	});
+
+	it("writes character references for edge whitespace and carriage returns so the output round-trips", () => {
+		const serialize = (children: Root["children"]) =>
+			Result.getOrThrow(Markdown.stringifyResult(Root.make({ children })));
+		expect(serialize([Paragraph.make({ children: [Text.make({ value: "trailing " })] })])).toBe("trailing&#32;\n");
+		expect(serialize([Paragraph.make({ children: [Text.make({ value: "a\rb" })] })])).toBe("a&#13;b\n");
+		expect(serialize([Heading.make({ depth: 2, children: [Text.make({ value: " edge " })] })])).toBe(
+			"## &#32;edge&#32;\n",
+		);
 	});
 
 	it("escapes { in text when an MDX node is present in the tree", () => {
