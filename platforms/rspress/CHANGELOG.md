@@ -1,5 +1,29 @@
 # rspress-plugin-api-extractor
 
+## 0.21.24
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/commands | dependency | updated | 0.26.0 | 0.27.0 |
+| @effected/markdown | dependency | updated | 0.38.0 | 0.39.0 |
+| @effected/npm | dependency | updated | 0.38.1 | 0.39.0 |
+| @effected/package-json | dependency | updated | 0.35.4 | 0.35.5 |
+| @effected/pnpm | dependency | updated | 0.5.1 | 0.6.0 |
+| @tsdoctor/bundle | dependency | updated | 0.10.5 | 0.10.6 |
+| @tsdoctor/model | dependency | updated | 0.11.6 | 0.11.7 |
+| @tsdoctor/pages | dependency | updated | 0.6.6 | 0.6.7 |
+| @tsdoctor/registry | dependency | updated | 0.8.6 | 0.8.7 |
+
+[#502][#502]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#502]: https://github.com/spencerbeggs/tsdoctor/pull/502
+
 ## 0.21.23
 
 ### Dependencies
