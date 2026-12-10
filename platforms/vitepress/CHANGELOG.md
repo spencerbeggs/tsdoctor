@@ -1,5 +1,33 @@
 # vitepress-plugin-api-extractor
 
+## 0.6.22
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/config-file | dependency | updated | 0.40.0 | 0.41.0 |
+| @effected/glob | dependency | updated | 0.25.0 | 0.26.0 |
+| @effected/npm | dependency | updated | 0.38.0 | 0.38.1 |
+| @effected/package-json | dependency | updated | 0.35.3 | 0.35.4 |
+| @effected/pnpm | dependency | updated | 0.5.0 | 0.5.1 |
+| @effected/tsconfig-json | dependency | updated | 0.29.0 | 0.30.0 |
+| @effected/walker | dependency | updated | 0.36.0 | 0.37.0 |
+| @effected/xdg | dependency | updated | 0.33.0 | 0.34.0 |
+| @tsdoctor/bundle | dependency | updated | 0.10.4 | 0.10.5 |
+| @tsdoctor/model | dependency | updated | 0.11.5 | 0.11.6 |
+| @tsdoctor/pages | dependency | updated | 0.6.5 | 0.6.6 |
+| @tsdoctor/registry | dependency | updated | 0.8.5 | 0.8.6 |
+| @tsdoctor/vfs | dependency | updated | 0.8.5 | 0.8.6 |
+
+[#499][#499]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#499]: https://github.com/spencerbeggs/tsdoctor/pull/499
+
 ## 0.6.21
 
 ### Dependencies

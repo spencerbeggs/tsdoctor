@@ -1,5 +1,21 @@
 # @tsdoctor/vfs
 
+## 0.8.6
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/tsconfig-json | peerDependency | updated | ^0.29.0 | ^0.30.0 |
+
+[#499][#499]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#499]: https://github.com/spencerbeggs/tsdoctor/pull/499
+
 ## 0.8.5
 
 ### Dependencies
