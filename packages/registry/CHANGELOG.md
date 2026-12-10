@@ -1,5 +1,21 @@
 # @tsdoctor/registry
 
+## 0.8.7
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/package-json | dependency | updated | 0.35.4 | 0.35.5 |
+
+[#502][#502]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#502]: https://github.com/spencerbeggs/tsdoctor/pull/502
+
 ## 0.8.6
 
 ### Dependencies
