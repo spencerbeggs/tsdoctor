@@ -1,5 +1,24 @@
 # @tsdoctor/registry
 
+## 0.8.6
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/package-json | dependency | updated | 0.35.3 | 0.35.4 |
+| @tsdoctor/vfs | dependency | updated | 0.8.5 | 0.8.6 |
+| @effected/tsconfig-json | peerDependency | updated | ^0.29.0 | ^0.30.0 |
+| @effected/xdg | peerDependency | updated | ^0.33.0 | ^0.34.0 |
+
+[#499][#499]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#499]: https://github.com/spencerbeggs/tsdoctor/pull/499
+
 ## 0.8.5
 
 ### Dependencies
