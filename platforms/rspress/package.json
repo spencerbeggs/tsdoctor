@@ -86,7 +86,7 @@
 		"@effected/toml": "catalog:effected",
 		"@microsoft/tsdoc": "~0.17.0",
 		"@rspress/core": "catalog:rspress",
-		"@tsdown/css": "^0.23.7",
+		"@tsdown/css": "^0.23.10",
 		"@types/hast": "^3.0.5",
 		"@types/mdast": "^4.0.4",
 		"@types/node": "catalog:effected",

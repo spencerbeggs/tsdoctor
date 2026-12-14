@@ -9,7 +9,7 @@ catalogs:
     "@types/react-dom": ^19.3.0
     "@rspress/plugin-sitemap": ^2.1.5
     rspress-plugin-mermaid: ^2.0.0
-    "@types/node": ^26.6.11
+    "@types/node": ^26.6.12
   rspress:peers:
     "@rspress/core": ^2.1.0
     react: ^19.3.0
@@ -24,7 +24,7 @@ catalogs:
     vitepress: ^2.0.0-alpha.21
     vitepress-plugin-api-extractor: ^0.6.13
     "@shikijs/vitepress-twoslash": ^4.6.0
-    "@types/node": ^26.6.11
+    "@types/node": ^26.6.12
   vitepress:peers:
     vitepress: ^2.0.0-alpha.21
     vitepress-plugin-api-extractor: ^0.6.0
