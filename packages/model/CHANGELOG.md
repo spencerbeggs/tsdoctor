@@ -1,5 +1,23 @@
 # @tsdoctor/model
 
+## 0.11.8
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/kit | dependency | updated | 0.22.0 | 0.23.0 |
+| @effected/yaml | dependency | updated | 0.34.0 | 0.34.1 |
+| @tsdoctor/vfs | dependency | updated | 0.8.6 | 0.8.7 |
+
+[#506][#506]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#506]: https://github.com/spencerbeggs/tsdoctor/pull/506
+
 ## 0.11.7
 
 ### Dependencies
