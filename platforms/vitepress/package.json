@@ -41,6 +41,7 @@
 		"@effected/github": "catalog:effected:exact",
 		"@effected/github-references": "catalog:effected:exact",
 		"@effected/glob": "catalog:effected:exact",
+		"@effected/http": "catalog:effected:exact",
 		"@effected/images": "catalog:effected:exact",
 		"@effected/jsonc": "catalog:effected:exact",
 		"@effected/jwt": "catalog:effected:exact",
