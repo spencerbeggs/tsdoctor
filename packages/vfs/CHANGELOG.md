@@ -1,5 +1,21 @@
 # @tsdoctor/vfs
 
+## 0.8.9
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/kit | dependency | updated | 0.24.0 | 0.25.0 |
+
+[#511][#511]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#511]: https://github.com/spencerbeggs/tsdoctor/pull/511
+
 ## 0.8.8
 
 ### Dependencies

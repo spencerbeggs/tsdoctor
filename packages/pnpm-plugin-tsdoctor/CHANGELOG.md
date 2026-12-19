@@ -1,5 +1,35 @@
 # @tsdoctor/pnpm-plugin-tsdoctor
 
+## 0.2.15
+
+### Features
+
+- `twoslash` and `twoslash-vue` now accept TypeScript 7 as a peer, through `overrides` entries with `:peer`. A site whose own toolchain is on TypeScript 7 no longer gets an unmet-peer report for them. Silk's pnpm plugin used to carry these rules and has dropped them.
+
+### Build System
+
+- The plugin now builds on rolldown-pnpm-config 4.3.0, whose hook is bundled into the published pnpmfile. A setting the plugin manages now applies even where pnpm would otherwise hand the hook its own default for that key. A key the repository sets itself still wins.
+- The plugin no longer sets `peerDependencyRules`, which pnpm 12 deprecates and pnpm 13 does not read. Its two `@napi-rs/wasm-runtime` rules for `@emnapi/core` and `@emnapi/runtime` are now `overrides` entries with `:peer`, which replace the declared peer range where the old rules only silenced the report.
+
+### Maintenance
+
+#### Updates 1 catalog:rspress version
+
+- `rspress-plugin-api-extractor` ^0.21.26 -> ^0.21.27 (peer ^0.21.0)
+
+#### Updates 1 catalog:vitepress version
+
+- `vitepress-plugin-api-extractor` ^0.6.25 -> ^0.6.26 (peer ^0.6.0) [#511][#511]
+
+* `catalog:rspress` moves `@rspress/core` and `@rspress/plugin-sitemap` to `^2.2.0` (peer `^2.2.0`, raised from `^2.1.0` for `@rspress/core`), `@types/react` to `^19.3.4` and `@types/node` to `^26.6.12`.
+* `catalog:vitepress` moves `@shikijs/vitepress-twoslash` to `^4.6.1` (peer `^4.6.1`) and `@types/node` to `^26.6.12`. [#511][#511]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#511]: https://github.com/spencerbeggs/tsdoctor/pull/511
+
 ## 0.2.14
 
 ### Maintenance
