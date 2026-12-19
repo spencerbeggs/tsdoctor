@@ -23,8 +23,8 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 		rspress: {
 			packages: {
 				"@rspress/core": {
-					dependency: "^2.1.5",
-					peer: { value: "^2.1.0", strategy: "lock-minor" },
+					dependency: "^2.2.0",
+					peer: { value: "^2.2.0", strategy: "lock-minor" },
 				},
 				react: {
 					dependency: "^19.3.1",
@@ -35,7 +35,7 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 					peer: { value: "^19.3.0", strategy: "lock-minor" },
 				},
 				"@types/react": {
-					dependency: "^19.3.3",
+					dependency: "^19.3.4",
 					peer: { value: "^19.3.0", strategy: "lock-minor" },
 				},
 				"@types/react-dom": {
@@ -43,21 +43,21 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 					peer: { value: "^19.3.0", strategy: "lock-minor" },
 				},
 				"@types/node": {
-					dependency: "^26.6.11",
+					dependency: "^26.6.12",
 					peer: { value: "^26.6.0", strategy: "lock-minor" },
 				},
 				// The official plugins an api-extractor site almost always installs beside it; served here so a
 				// site takes every RSPress piece from one catalog. Peers carried over from silk's `docs` catalog.
 				"@rspress/plugin-sitemap": {
-					dependency: "^2.1.5",
-					peer: { value: "^2.1.5", strategy: "lock" },
+					dependency: "^2.2.0",
+					peer: { value: "^2.2.0", strategy: "lock" },
 				},
 				"rspress-plugin-mermaid": {
 					dependency: "^2.0.0",
 					peer: { value: "^2.0.0", strategy: "lock" },
 				},
 				"rspress-plugin-api-extractor": {
-					dependency: "^0.21.26",
+					dependency: "^0.21.27",
 					peer: { value: "^0.21.0", strategy: "lock-minor" },
 					source: "workspace",
 				},
@@ -79,15 +79,15 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 					peer: { value: "^2.0.0-alpha.21", strategy: "lock" },
 				},
 				"@shikijs/vitepress-twoslash": {
-					dependency: "^4.6.0",
-					peer: { value: "^4.6.0", strategy: "lock" },
+					dependency: "^4.6.1",
+					peer: { value: "^4.6.1", strategy: "lock" },
 				},
 				"@types/node": {
-					dependency: "^26.6.11",
+					dependency: "^26.6.12",
 					peer: { value: "^26.6.0", strategy: "lock-minor" },
 				},
 				"vitepress-plugin-api-extractor": {
-					dependency: "^0.6.25",
+					dependency: "^0.6.26",
 					peer: { value: "^0.6.0", strategy: "lock-minor" },
 					source: "workspace",
 				},
@@ -111,10 +111,22 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 		],
 		commit: { scope: "pnpm-plugin-tsdoctor" },
 	},
-	peerDependencyRules: {
-		allowedVersions: {
-			"@napi-rs/wasm-runtime>@emnapi/core": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4",
-			"@napi-rs/wasm-runtime>@emnapi/runtime": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4",
+	// Peer ranges the adapters' dependency trees need widened, written as `overrides` with `:peer`
+	// (pnpm 13 does not read `peerDependencyRules`). A `:peer` override REPLACES the declared range
+	// instead of adding to it, so each value lists every version accepted, the upstream ones included.
+	//
+	// - `twoslash` and `twoslash-vue` declare `typescript ^5.5.0 || ^6.0.0`. A site whose own
+	//   toolchain is on TypeScript 7 would otherwise get an unmet-peer report for them. These came
+	//   from silk's pnpm plugin until it dropped them as tsdoctor's to own. `@shikijs/twoslash`
+	//   (`>=5.5.0`), `@typescript/vfs` and `vue` (`*`) already accept every version and need no rule.
+	// - `@napi-rs/wasm-runtime` names the emnapi betas one at a time, and rspack's wasm binding can
+	//   pin a newer beta than the runtime it ships beside lists.
+	overrides: {
+		rules: {
+			"twoslash>typescript:peer": "^5.5.0 || ^6.0.0 || ^7.0.0 || ^7.1.0-beta",
+			"twoslash-vue>typescript:peer": "^5.5.0 || ^6.0.0 || ^7.0.0 || ^7.1.0-beta",
+			"@napi-rs/wasm-runtime>@emnapi/core:peer": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4",
+			"@napi-rs/wasm-runtime>@emnapi/runtime:peer": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4",
 		},
 	},
 	// Export-only: `pnpm:export` writes this repository's own pnpm-workspace.yaml. Here the config
