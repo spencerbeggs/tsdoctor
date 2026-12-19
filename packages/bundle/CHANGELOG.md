@@ -1,5 +1,21 @@
 # @tsdoctor/bundle
 
+## 0.10.9
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/xdg | peerDependency | updated | ^0.35.0 | ^0.36.0 |
+
+[#511][#511]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#511]: https://github.com/spencerbeggs/tsdoctor/pull/511
+
 ## 0.10.8
 
 ### Dependencies
