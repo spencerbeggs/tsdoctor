@@ -1,5 +1,24 @@
 # @tsdoctor/bundle
 
+## 0.10.10
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/glob | dependency | updated | 0.27.0 | 0.27.1 |
+| @effected/walker | dependency | updated | 0.38.0 | 0.38.1 |
+| @effected/github | peerDependency | updated | ^0.40.0 | ^0.41.0 |
+| @effected/npm | peerDependency | updated | ^0.40.0 | ^0.41.0 |
+
+[#513][#513]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#513]: https://github.com/spencerbeggs/tsdoctor/pull/513
+
 ## 0.10.9
 
 ### Dependencies
