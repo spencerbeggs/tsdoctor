@@ -1,17 +1,13 @@
-/**
- * Format an API Extractor `Excerpt` into a clean, line-wrapped type signature
- * string, and optionally inject cross-links driven by canonical references.
- * Pure.
- *
- * @packageDocumentation
- */
+// Format an API Extractor `Excerpt` into a clean, line-wrapped type signature
+// string, and optionally inject cross-links driven by canonical references.
+// Pure.
 
 import type { Excerpt } from "@microsoft/api-extractor-model";
 
 import { escapeRegExp } from "./internal/text.js";
 
 /**
- * Options for {@link format}.
+ * Options for `Signature.format`.
  *
  * @public
  */

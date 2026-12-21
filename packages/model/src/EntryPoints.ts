@@ -1,9 +1,5 @@
-/**
- * Multi-entry-point resolution: flatten a package's entry points into
- * deduplicated items, recording which entry points export each one. Pure.
- *
- * @packageDocumentation
- */
+// Multi-entry-point resolution: flatten a package's entry points into
+// deduplicated items, recording which entry points export each one. Pure.
 
 import type { ApiItem, ApiPackage } from "@microsoft/api-extractor-model";
 

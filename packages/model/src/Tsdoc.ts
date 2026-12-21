@@ -1,11 +1,7 @@
-/**
- * Pure TSDoc + API-model documentation extraction. Each function reads
- * documentation off an `ApiItem` (or a raw TSDoc `DocNode`) and returns plain
- * data — no rendering, no I/O, no error channel: absence is `null` or empty,
- * never an error.
- *
- * @packageDocumentation
- */
+// Pure TSDoc + API-model documentation extraction. Each function reads
+// documentation off an `ApiItem` (or a raw TSDoc `DocNode`) and returns plain
+// data — no rendering, no I/O, no error channel: absence is `null` or empty,
+// never an error.
 
 import type { MarkdownNode, PhrasingContent } from "@effected/markdown";
 import { Code, InlineCode, Link, Paragraph, Text } from "@effected/markdown";
@@ -72,8 +68,8 @@ export function plainText(node: DocNode): string {
 
 /**
  * Convert a TSDoc DocNode tree to markdown nodes, preserving structure the
- * plain-text flattener drops: code spans become {@link InlineCode}, url
- * `{@link}` tags become {@link Link} nodes, fenced code becomes {@link Code}
+ * plain-text flattener drops: code spans become `InlineCode`, url
+ * `{@link}` tags become `Link` nodes, fenced code becomes `Code`
  * blocks. Code-destination `{@link}` tags (declaration references) flatten to
  * their display text — resolving them to URLs is the caller's cross-linking
  * concern, not this layer's.

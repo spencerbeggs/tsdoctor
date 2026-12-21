@@ -1,16 +1,12 @@
-/**
- * Effect-typed loading of Microsoft API Extractor `.api.json` models.
- *
- * @remarks
- * `load` deliberately requires no `FileSystem` service: the underlying
- * `@microsoft/api-extractor-model` deserializer only exposes a file-path
- * entry point (`ApiModel#loadPackage` / `ApiPackage.loadFromJsonFile`) and
- * performs its own synchronous fs read — injecting a `FileSystem` the loader
- * would silently bypass would be dishonest dependency injection. Failures are
- * typed on the error channel instead.
- *
- * @packageDocumentation
- */
+// Effect-typed loading of Microsoft API Extractor `.api.json` models.
+//
+// @remarks
+// `load` deliberately requires no `FileSystem` service: the underlying
+// `@microsoft/api-extractor-model` deserializer only exposes a file-path
+// entry point (`ApiModel#loadPackage` / `ApiPackage.loadFromJsonFile`) and
+// performs its own synchronous fs read — injecting a `FileSystem` the loader
+// would silently bypass would be dishonest dependency injection. Failures are
+// typed on the error channel instead.
 
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";

@@ -1,11 +1,7 @@
-/**
- * Pure API-item analysis: categorization, namespace member extraction,
- * inheritance, and source-link derivation. All functions accept either an
- * `ApiPackage` (legacy single-entry: reads `entryPoints[0]`) or the
- * `ResolvedEntryItem[]` produced by {@link EntryPoints.resolve | EntryPoints.resolve}.
- *
- * @packageDocumentation
- */
+// Pure API-item analysis: categorization, namespace member extraction,
+// inheritance, and source-link derivation. All functions accept either an
+// `ApiPackage` (legacy single-entry: reads `entryPoints[0]`) or the
+// `ResolvedEntryItem[]` produced by {@link EntryPoints.resolve | EntryPoints.resolve}.
 
 import type { ApiClass, ApiInterface, ApiItem, ApiNamespace, ApiPackage } from "@microsoft/api-extractor-model";
 import { ApiItemKind } from "@microsoft/api-extractor-model";
@@ -29,7 +25,7 @@ export interface CategorySpec {
 }
 
 /**
- * The result of {@link categorize}: items grouped by category key, plus the
+ * The result of `ApiItems.categorize`: items grouped by category key, plus the
  * items no category matched. Uncategorized items are returned as data — the
  * caller decides whether to warn.
  *
@@ -65,7 +61,7 @@ export interface Inheritance {
 }
 
 /**
- * Repository target for {@link sourceLink} — framework-neutral shape a
+ * Repository target for `ApiItems.sourceLink` — framework-neutral shape a
  * consumer's source config assigns to structurally.
  *
  * @public
@@ -225,7 +221,7 @@ function memberSlot(member: ApiItem): Routes.MemberSlot {
  * canonical reference.
  *
  * @remarks
- * The ONE place an API item is turned into the {@link Routes.MemberRef} shape
+ * The ONE place an API item is turned into the `Routes.MemberRef` shape
  * anchor computation needs. Both the cross-link route map and the rendered
  * page call this, so a member's `#fragment` and its `id=` cannot disagree —
  * which they did before Task 1.1, when each side derived anchors separately.
@@ -240,7 +236,7 @@ export function memberAnchors(item: ApiClass | ApiInterface): ReadonlyMap<string
 	return Routes.memberAnchors(memberRefs(item));
 }
 
-/** The {@link Routes.MemberRef} view of a class or interface's members. */
+/** The `Routes.MemberRef` view of a class or interface's members. */
 function memberRefs(item: ApiClass | ApiInterface): Routes.MemberRef[] {
 	return item.members.map((member) => ({
 		id: member.canonicalReference?.toString() ?? member.displayName,
@@ -254,7 +250,7 @@ function memberRefs(item: ApiClass | ApiInterface): Routes.MemberRef[] {
  * canonical reference.
  *
  * @remarks
- * The {@link Routes.memberRouteKeys} vocabulary over real API items — see
+ * The `Routes.memberRouteKeys` vocabulary over real API items — see
  * there for which keys are emitted and why `Class#member` is not one of them.
  *
  * @public
