@@ -1,11 +1,7 @@
-/**
- * Link known API item names in prose to their docs. Immutable: construct one
- * per build from either a precomputed name → route map ({@link CrossLinker.fromRoutes})
- * or item refs plus an injected URL scheme ({@link CrossLinker.fromRefs}).
- * Pure.
- *
- * @packageDocumentation
- */
+// Link known API item names in prose to their docs. Immutable: construct one
+// per build from either a precomputed name → route map ({@link CrossLinker.fromRoutes})
+// or item refs plus an injected URL scheme ({@link CrossLinker.fromRefs}).
+// Pure.
 
 import { escapeRegExp } from "./internal/text.js";
 import type { ApiItemRef, RouteFormatter } from "./types.js";

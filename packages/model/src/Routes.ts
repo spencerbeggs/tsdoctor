@@ -1,17 +1,13 @@
-/**
- * Output-route computation: collision detection over route candidates and the
- * canonical anchor-id sanitizer. Detection is pure; the typed
- * {@link RouteCollisionError} is the artifact a consumer fails its build with.
- *
- * @packageDocumentation
- */
+// Output-route computation: collision detection over route candidates and the
+// canonical anchor-id sanitizer. Detection is pure; the typed
+// {@link RouteCollisionError} is the artifact a consumer fails its build with.
 
 import { Schema } from "effect";
 
 /**
  * A candidate output route for collision detection. All-string and
  * serializable — candidates cross the error boundary inside
- * {@link RouteCollisionError} and may be persisted by consumer diagnostics.
+ * `RouteCollisionError` and may be persisted by consumer diagnostics.
  *
  * @public
  */
@@ -140,7 +136,7 @@ export function sanitizeId(displayName: string, prefix: string = ""): string {
 /**
  * Which slot a class member occupies. Two members may share a display name
  * while occupying different slots (a `static create()` beside an instance
- * `create()`), which is what {@link memberAnchors} disambiguates.
+ * `create()`), which is what `memberAnchors` disambiguates.
  *
  * @public
  */
@@ -169,8 +165,8 @@ export interface MemberRef {
  * The anchor for a single member, given an already-decided prefix.
  *
  * @remarks
- * A thin alias over {@link sanitizeId} that names the intent at the call site.
- * Prefer {@link memberAnchors} when rendering a whole class — deciding the
+ * A thin alias over `sanitizeId` that names the intent at the call site.
+ * Prefer `memberAnchors` when rendering a whole class — deciding the
  * prefix per member is the part that is easy to get wrong.
  *
  * @public
@@ -184,7 +180,7 @@ export function memberAnchor(displayName: string, prefix: string = ""): string {
  *
  * @remarks
  * Static slots lead because the bare cross-link key `Class.member` canonically
- * means the static member (see {@link memberRouteKeys}). One naming decision
+ * means the static member (see `memberRouteKeys`). One naming decision
  * applied to both halves: the name that resolves to a member is the name that
  * member's anchor uses.
  */
@@ -216,7 +212,7 @@ const SLOT_PREFIX: Readonly<Record<MemberSlot, string>> = {
 
 /**
  * Compute the anchor for every member of one class, keyed by
- * {@link MemberRef.id}.
+ * `MemberRef.id`.
  *
  * @remarks
  * When several members sanitize to the same anchor, the highest-priority slot
@@ -262,7 +258,7 @@ const STATIC_SLOTS: ReadonlySet<MemberSlot> = new Set<MemberSlot>(["static-prope
 
 /**
  * Cross-link keys for one class's members, mapped to the member they resolve
- * to ({@link MemberRef.id}).
+ * to (`MemberRef.id`).
  *
  * @remarks
  * The bare `Class.member` key resolves to the STATIC member when a class has
