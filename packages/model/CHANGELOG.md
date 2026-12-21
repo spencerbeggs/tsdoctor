@@ -1,5 +1,25 @@
 # @tsdoctor/model
 
+## 0.11.11
+
+### Documentation
+
+- Fixed TSDoc comments whose `{@link}` references to `export * as` namespace members could not be resolved, so generated API documentation no longer carries broken links for them [#517][#517]
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @microsoft/api-extractor-model | dependency | updated | ^7.33.17 | ^7.33.19 |
+
+[#517][#517]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#517]: https://github.com/spencerbeggs/tsdoctor/pull/517
+
 ## 0.11.10
 
 ### Dependencies
