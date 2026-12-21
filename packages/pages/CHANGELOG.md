@@ -1,5 +1,22 @@
 # @tsdoctor/pages
 
+## 0.6.11
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @microsoft/api-extractor-model | dependency | updated | ^7.33.17 | ^7.33.19 |
+| @tsdoctor/model | dependency | updated | 0.11.10 | 0.11.11 |
+
+[#517][#517]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#517]: https://github.com/spencerbeggs/tsdoctor/pull/517
+
 ## 0.6.10
 
 ### Dependencies
