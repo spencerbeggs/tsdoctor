@@ -37,7 +37,6 @@ import { CrossLinker } from "./CrossLinker.js";
 import { phrasingFromMarkdown } from "./internal/prose.js";
 import * as Signature from "./Signature.js";
 import * as Tsdoc from "./Tsdoc.js";
-// biome-ignore lint/suspicious/noDeprecatedImports: this module is deprecated alongside these types and is their only consumer
 import type { ApiItemRef, DocMeta, ItemKindSlug, RenderPackageOptions, RenderedDoc } from "./types.js";
 
 const KIND_SLUG: Readonly<Record<string, ItemKindSlug>> = {
