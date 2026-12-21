@@ -14,9 +14,7 @@ export type ShikiThemeInput = string | { readonly [key: string]: unknown };
  * light/dark pair, or a raw theme object.
  */
 export type ShikiThemeOption =
-	| string
-	| { readonly light: string; readonly dark: string }
-	| { readonly [key: string]: unknown };
+	string | { readonly light: string; readonly dark: string } | { readonly [key: string]: unknown };
 
 /**
  * Theme configuration for Shiki highlighting
