@@ -1,6 +1,6 @@
 import { assert, describe, it } from "@effect/vitest";
 import { MemoryFileSystem } from "@effected/memfs";
-import { Effect, FileSystem } from "effect";
+import { Effect } from "effect";
 import { VirtualPackage, mergeVfs, prefixVfs } from "../src/index.js";
 
 describe("VirtualPackage", () => {

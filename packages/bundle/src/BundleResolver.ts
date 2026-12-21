@@ -17,13 +17,7 @@ import type { PlatformOverrides } from "./PlatformOverrides.js";
  * @public
  */
 export type ProvenanceSource =
-	| "manifest.platform"
-	| "manifest.leaf"
-	| "manifest.project"
-	| "packageJson"
-	| "apiModel"
-	| "tsconfig"
-	| "inferred";
+	"manifest.platform" | "manifest.leaf" | "manifest.project" | "packageJson" | "apiModel" | "tsconfig" | "inferred";
 
 /**
  * A resolved value carrying its provenance.

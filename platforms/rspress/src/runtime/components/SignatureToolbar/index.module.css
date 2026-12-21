@@ -14,14 +14,14 @@
 	border-top-right-radius: var(--api-border-radius);
 }
 
-html.rp-dark .toolbar {
-	background-color: var(--api-color-bg);
-	border-bottom-color: var(--api-color-border);
-}
-
 /* Toolbar with member heading */
 .toolbar:has(.memberHeading) {
 	justify-content: space-between;
+}
+
+html.rp-dark .toolbar {
+	background-color: var(--api-color-bg);
+	border-bottom-color: var(--api-color-border);
 }
 
 .toolbar :global(h2),

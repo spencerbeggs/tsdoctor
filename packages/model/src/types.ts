@@ -1,10 +1,6 @@
-/**
- * Public types for the markdown output system. The two consumer-specific pieces
- * — frontmatter and crosslink routes — are injected via FrontmatterRenderer and
- * RouteFormatter; the body rendering is shared.
- *
- * @packageDocumentation
- */
+// Public types for the markdown output system. The two consumer-specific pieces
+// — frontmatter and crosslink routes — are injected via FrontmatterRenderer and
+// RouteFormatter; the body rendering is shared.
 
 import type { ApiItem } from "@microsoft/api-extractor-model";
 

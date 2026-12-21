@@ -1,11 +1,7 @@
-/**
- * Detection of synthetic base declarations — unexported items API Extractor
- * hoisted into the model (via `includeForgottenExports`) because an exported
- * class's extends clause references them (the `Foo_base` pattern from Effect
- * `Schema.Class` / mixin factories). Pure.
- *
- * @packageDocumentation
- */
+// Detection of synthetic base declarations — unexported items API Extractor
+// hoisted into the model (via `includeForgottenExports`) because an exported
+// class's extends clause references them (the `Foo_base` pattern from Effect
+// `Schema.Class` / mixin factories). Pure.
 
 import type { ApiClass, ApiItem } from "@microsoft/api-extractor-model";
 import { ApiExportedMixin, ApiItemKind, ExcerptTokenKind } from "@microsoft/api-extractor-model";
@@ -38,14 +34,14 @@ export interface SyntheticBase {
 }
 
 /**
- * The result of {@link detect}.
+ * The result of `SyntheticBases.detect`.
  *
  * @public
  */
 export interface SyntheticBaseDetection {
 	/** Detected base declarations, keyed by the base ApiItem (identity). */
 	readonly bases: ReadonlyMap<ApiItem, SyntheticBase>;
-	/** Owner class -> its synthetic base declaration (identity keys). */
+	/** Owner class to its synthetic base declaration (identity keys). */
 	readonly baseByOwner: ReadonlyMap<ApiItem, ApiItem>;
 }
 

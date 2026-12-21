@@ -114,9 +114,9 @@ function stripTimestamps(value: unknown): unknown {
 		return value;
 	}
 
-	const property = value["property"] ?? value["name"];
+	const property = value.property ?? value.name;
 	const isTimestampTag = typeof property === "string" && TIMESTAMP_KEYS.has(property);
-	const isJsonLd = value["type"] === "application/ld+json";
+	const isJsonLd = value.type === "application/ld+json";
 
 	const result: Record<string, unknown> = {};
 	for (const key of Object.keys(value).sort()) {

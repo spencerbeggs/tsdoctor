@@ -1,23 +1,19 @@
-/**
- * The single markdown output system. Renders an API Extractor item's body
- * (shared across consumers) and assembles it with an injected frontmatter
- * block and injected crosslink routes. Pure: no I/O, no JSX, no framework.
- *
- * @remarks
- * Bodies are built as `@effected/markdown` node trees and serialized with the
- * canonical serializer; {@link tree} exposes the pre-serialization nodes as
- * the seam a future framework-neutral page IR builds on.
- *
- * @deprecated This module is superseded by `@tsdoctor/pages`, the
- * framework-neutral page IR that carries everything the product page needs
- * (signatures, members with anchors, tables, examples, navigation, head
- * tags). Use `buildPage` to lift an `ApiItem` into a `Page`, then
- * `renderMarkdown` (string) or `markdownTree` (mdast nodes) from
- * `@tsdoctor/pages`. Every export here is kept for one more minor and will be
- * deleted after that.
- *
- * @packageDocumentation
- */
+// The single markdown output system. Renders an API Extractor item's body
+// (shared across consumers) and assembles it with an injected frontmatter
+// block and injected crosslink routes. Pure: no I/O, no JSX, no framework.
+//
+// @remarks
+// Bodies are built as `@effected/markdown` node trees and serialized with the
+// canonical serializer; {@link tree} exposes the pre-serialization nodes as
+// the seam a future framework-neutral page IR builds on.
+//
+// @deprecated This module is superseded by `@tsdoctor/pages`, the
+// framework-neutral page IR that carries everything the product page needs
+// (signatures, members with anchors, tables, examples, navigation, head
+// tags). Use `buildPage` to lift an `ApiItem` into a `Page`, then
+// `renderMarkdown` (string) or `markdownTree` (mdast nodes) from
+// `@tsdoctor/pages`. Every export here is kept for one more minor and will be
+// deleted after that.
 
 import type { FlowContent, PhrasingContent } from "@effected/markdown";
 import {
@@ -41,7 +37,6 @@ import { CrossLinker } from "./CrossLinker.js";
 import { phrasingFromMarkdown } from "./internal/prose.js";
 import * as Signature from "./Signature.js";
 import * as Tsdoc from "./Tsdoc.js";
-// biome-ignore lint/suspicious/noDeprecatedImports: this module is deprecated alongside these types and is their only consumer
 import type { ApiItemRef, DocMeta, ItemKindSlug, RenderPackageOptions, RenderedDoc } from "./types.js";
 
 const KIND_SLUG: Readonly<Record<string, ItemKindSlug>> = {
@@ -55,7 +50,7 @@ const KIND_SLUG: Readonly<Record<string, ItemKindSlug>> = {
 };
 
 /**
- * The default emit rule for {@link docs}: drop compiler-synthetic forgotten
+ * The default emit rule for `Render.docs`: drop compiler-synthetic forgotten
  * exports — items the model retains only because API Extractor ran with
  * `includeForgottenExports: true` (e.g. the `*_base` classes TypeScript hoists
  * for Effect class mixins). Those carry `isExported === false` on
@@ -75,7 +70,7 @@ const signatureOf = (item: ApiItem): string => {
 };
 
 /**
- * Options for {@link item} and {@link tree}: the package name used in
+ * Options for `Render.item` and `Render.tree`: the package name used in
  * fallbacks and an optional crosslinker applied to the rendered prose.
  *
  * @deprecated Use `BuildPageInput` from `@tsdoctor/pages`, which carries the
@@ -90,7 +85,7 @@ export interface RenderItemOptions {
 
 /**
  * Render one API item's markdown body as flow nodes — the pre-serialization
- * form of {@link item}.
+ * form of `Render.item`.
  *
  * @deprecated Use `buildPage` + `markdownTree` from `@tsdoctor/pages`, which
  * yields the same `FlowContent` nodes from a typed `Page`.

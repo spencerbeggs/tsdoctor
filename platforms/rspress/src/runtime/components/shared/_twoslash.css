@@ -441,6 +441,19 @@ html.rp-dark {
 	color: var(--twoslash-docs-color);
 }
 
+/* Hover popup paragraph and list base styles (ahead of the higher-specificity overrides below) */
+.twoslash-popup-docs p {
+	text-wrap: auto;
+	font-size: 0.9rem;
+	line-height: 1.1rem;
+}
+
+.twoslash-popup-docs ul,
+.twoslash-popup-docs ol {
+	padding-left: 1.25em;
+	margin: 0.5em 0;
+}
+
 /* Style remarks content to flow naturally after the main description */
 .twoslash-tag-remarks {
 	display: block;
@@ -476,12 +489,6 @@ html.rp-dark {
 	border: 1px solid var(--twoslash-border-color);
 }
 
-.twoslash-popup-docs p {
-	text-wrap: auto;
-	font-size: 0.9rem;
-	line-height: 1.1rem;
-}
-
 /* Override default paragraph/list margins in hover popup docs */
 .twoslash-popup-docs p:first-child {
 	margin-top: 0;
@@ -491,13 +498,6 @@ html.rp-dark {
 .twoslash-popup-docs ul:last-child,
 .twoslash-popup-docs ol:last-child {
 	margin-bottom: 0;
-}
-
-/* List styling in hover popups */
-.twoslash-popup-docs ul,
-.twoslash-popup-docs ol {
-	padding-left: 1.25em;
-	margin: 0.5em 0;
 }
 
 /* biome-ignore lint/style/noDescendingSpecificity: intentional — targets docs list items, not completions list items */
@@ -515,7 +515,6 @@ html.rp-dark {
 	text-underline-offset: 2px;
 	transition: all 0.2s ease;
 
-	/* biome-ignore lint/style/noDescendingSpecificity: intentional — this :hover is for api-type-link, not popup-container */
 	&:hover {
 		text-decoration-style: solid;
 		text-decoration-thickness: 2px;
