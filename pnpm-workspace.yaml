@@ -31,10 +31,10 @@ catalogs:
     "@shikijs/vitepress-twoslash": ^4.6.1
     "@types/node": ^26.6.0
 configDependencies:
-  "@effected/pnpm-plugin-effected": 0.31.3
-  "@okfit/pnpm-plugin-okfit": 0.1.12
-  "@savvy-web/pnpm-plugin-silk": 6.0.5
-  "@vitest-agent/pnpm-plugin-vitest-agent": 1.0.9
+  "@effected/pnpm-plugin-effected": 0.31.4
+  "@okfit/pnpm-plugin-okfit": 0.1.13
+  "@savvy-web/pnpm-plugin-silk": 6.1.0
+  "@vitest-agent/pnpm-plugin-vitest-agent": 1.0.10
 minimumReleaseAgeExclude:
   - "@effected/pnpm-plugin-effected"
   - "@savvy-web/pnpm-plugin-silk"
