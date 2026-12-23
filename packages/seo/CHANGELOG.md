@@ -1,5 +1,21 @@
 # @tsdoctor/seo
 
+## 0.7.2
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/package-json | peerDependency | updated | ^0.35.0 | ^0.36.0 |
+
+[#519][#519]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#519]: https://github.com/spencerbeggs/tsdoctor/pull/519
+
 ## 0.7.1
 
 ### Dependencies
