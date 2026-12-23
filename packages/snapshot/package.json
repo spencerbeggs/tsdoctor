@@ -40,7 +40,7 @@
 		"@effected/store": "catalog:effected",
 		"@types/node": "catalog:effected",
 		"effect": "catalog:effected",
-		"typescript": "^6.0.3"
+		"typescript": "^7.1.2"
 	},
 	"peerDependencies": {
 		"@effected/store": "catalog:effected:peers",

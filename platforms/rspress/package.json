@@ -79,7 +79,7 @@
 		"prettier": "^3.10.2",
 		"react-markdown": "^10.1.0",
 		"shiki": "^4.6.1",
-		"typescript": "^6.0.3",
+		"typescript": "^7.1.2",
 		"unist-util-visit": "^5.2.0"
 	},
 	"devDependencies": {

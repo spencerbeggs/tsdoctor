@@ -47,14 +47,14 @@
 		"@types/node": "catalog:effected",
 		"@typescript/vfs": "^1.6.6",
 		"effect": "catalog:effected",
-		"typescript": "^6.0.3"
+		"typescript": "^7.1.2"
 	},
 	"peerDependencies": {
 		"@effected/tsconfig-json": "catalog:effected:peers",
 		"@shikijs/twoslash": "^4.4.3",
 		"@typescript/vfs": "^1.6.5",
 		"effect": "catalog:effected:peers",
-		"typescript": "^6.0.3"
+		"typescript": "^7.1.2"
 	},
 	"peerDependenciesMeta": {
 		"@shikijs/twoslash": {

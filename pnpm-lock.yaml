@@ -420,7 +420,7 @@ catalogs:
   vitepress:
     '@shikijs/vitepress-twoslash':
       specifier: ^4.6.1
-      version: 4.7.0
+      version: 4.6.1
     '@types/node':
       specifier: ^26.6.12
       version: 26.6.12
@@ -478,7 +478,7 @@ importers:
     devDependencies:
       '@effected/plugin':
         specifier: catalog:effected
-        version: 0.18.0(@effect/tsgo@0.79.0)(@resvg/resvg-js@2.6.2)(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@types/node@26.6.12)(@types/react@19.3.4)(@vue/language-core@3.4.4)(effect@4.2.1)(tsdown@0.23.11)(tsx@4.23.16)(typescript@7.1.2)
+        version: 0.18.0(@effect/tsgo@0.79.0)(@resvg/resvg-js@2.6.2)(@tsdown/css@0.23.11)(@types/node@26.6.12)(@types/react@19.3.4)(@vue/language-core@3.4.3)(effect@4.2.1)(tsx@4.23.16)(typescript@7.1.2)
       '@okfit/plugin':
         specifier: catalog:okfit
         version: 0.6.17(@effected/memfs@0.36.0(effect@4.2.1))(@types/react@19.3.4)(redis@6.4.0)
@@ -595,8 +595,8 @@ importers:
         specifier: catalog:effected
         version: 4.2.1
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
   packages/model:
     dependencies:
@@ -644,8 +644,8 @@ importers:
         specifier: catalog:effected
         version: 4.2.1
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
   packages/pages:
     dependencies:
@@ -690,14 +690,14 @@ importers:
         specifier: catalog:effected
         version: 4.2.1
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
   packages/pnpm-plugin-tsdoctor:
     devDependencies:
       '@effected/plugin':
         specifier: catalog:effected
-        version: 0.18.0(@effect/tsgo@0.79.0)(@resvg/resvg-js@2.6.2)(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@types/node@26.6.12)(@types/react@19.3.4)(@vue/language-core@3.4.4)(effect@4.2.1)(tsdown@0.23.11)(tsx@4.23.16)(typescript@7.1.2)
+        version: 0.18.0(@effect/tsgo@0.79.0)(@resvg/resvg-js@2.6.2)(@tsdown/css@0.23.11)(@types/node@26.6.12)(@types/react@19.3.4)(@vue/language-core@3.4.3)(effect@4.2.1)(tsx@4.23.16)(typescript@7.1.2)
       '@types/node':
         specifier: catalog:effected
         version: 26.6.12
@@ -769,8 +769,8 @@ importers:
         specifier: catalog:effected
         version: 4.2.1
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
   packages/seo:
     dependencies:
@@ -791,8 +791,8 @@ importers:
         specifier: catalog:effected
         version: 4.2.1
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
   packages/snapshot:
     dependencies:
@@ -813,8 +813,8 @@ importers:
         specifier: catalog:effected
         version: 4.2.1
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
   packages/vfs:
     dependencies:
@@ -842,19 +842,19 @@ importers:
         version: 0.39.0(@effected/glob@0.27.2(effect@4.2.1))(effect@4.2.1)
       '@shikijs/twoslash':
         specifier: ^4.6.1
-        version: 4.7.0(supports-color@8.1.1)(typescript@6.0.3)
+        version: 4.6.1(supports-color@8.1.1)(typescript@7.1.2)
       '@types/node':
         specifier: catalog:effected
         version: 26.6.12
       '@typescript/vfs':
         specifier: ^1.6.6
-        version: 1.6.6(supports-color@8.1.1)(typescript@6.0.3)
+        version: 1.6.6(supports-color@8.1.1)(typescript@7.1.2)
       effect:
         specifier: catalog:effected
         version: 4.2.1
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
   platforms/rspress:
     dependencies:
@@ -950,7 +950,7 @@ importers:
         version: 7.33.20(@types/node@26.6.12)
       '@shikijs/twoslash':
         specifier: ^4.6.1
-        version: 4.7.0(supports-color@8.1.1)(typescript@6.0.3)
+        version: 4.6.1(supports-color@8.1.1)(typescript@7.1.2)
       '@tsdoctor/bundle':
         specifier: workspace:*
         version: link:../../packages/bundle
@@ -974,7 +974,7 @@ importers:
         version: link:../../packages/vfs
       '@typescript/vfs':
         specifier: ^1.6.6
-        version: 1.6.6(supports-color@8.1.1)(typescript@6.0.3)
+        version: 1.6.6(supports-color@8.1.1)(typescript@7.1.2)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -1000,8 +1000,8 @@ importers:
         specifier: ^4.6.1
         version: 4.7.0
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
       unist-util-visit:
         specifier: ^5.2.0
         version: 5.2.0
@@ -1020,7 +1020,7 @@ importers:
         version: 2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@tsdown/css':
         specifier: ^0.23.7
-        version: 0.23.11(@tsdown/exe@0.23.11)(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)(tsx@4.23.16)(typescript@6.0.3)(yaml@2.9.1)
+        version: 0.23.11(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)(tsx@4.23.16)(yaml@2.9.1)
       '@types/hast':
         specifier: ^3.0.5
         version: 3.0.5
@@ -1146,10 +1146,10 @@ importers:
         version: 7.33.20(@types/node@26.6.12)
       '@shikijs/twoslash':
         specifier: ^4.6.1
-        version: 4.7.0(supports-color@8.1.1)(typescript@6.0.3)
+        version: 4.6.1(supports-color@8.1.1)(typescript@7.1.2)
       '@shikijs/vitepress-twoslash':
         specifier: ^4.4.3
-        version: 4.7.0(supports-color@8.1.1)(typescript@6.0.3)
+        version: 4.6.1(supports-color@8.1.1)(typescript@7.1.2)
       '@tsdoctor/bundle':
         specifier: workspace:*
         version: link:../../packages/bundle
@@ -1175,8 +1175,8 @@ importers:
         specifier: ^4.6.1
         version: 4.7.0
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
     devDependencies:
       '@effect/vitest':
         specifier: catalog:effected
@@ -1189,7 +1189,7 @@ importers:
         version: 26.6.12
       vitepress:
         specifier: catalog:vitepress
-        version: 2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(nprogress@0.2.0)(postcss@8.5.35)(tsx@4.23.16)(typescript@6.0.3)(yaml@2.9.1)
+        version: 2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(nprogress@0.2.0)(postcss@8.5.35)(tsx@4.23.16)(typescript@7.1.2)(yaml@2.9.1)
 
   plugin:
     devDependencies:
@@ -1321,7 +1321,7 @@ importers:
     devDependencies:
       '@shikijs/vitepress-twoslash':
         specifier: catalog:vitepress
-        version: 4.7.0(supports-color@8.1.1)(typescript@7.1.2)
+        version: 4.6.1(supports-color@8.1.1)(typescript@7.1.2)
       '@types/node':
         specifier: catalog:vitepress
         version: 26.6.12
@@ -3024,20 +3024,40 @@ packages:
       react-dom:
         optional: true
 
+  '@shikijs/core@4.6.1':
+    resolution: {integrity: sha512-uYEPnOiM5pR40dS6J1GpG3iL36M3VW884FTArGwI9rDqo9rYcEVyHhNHxiXVh/z0K3kcUC/m3cBVlQtzGCO/Ig==}
+    engines: {node: '>=20'}
+
   '@shikijs/core@4.7.0':
     resolution: {integrity: sha512-LY5M40iN+rAtwBhXewR1b+GegZRdk1wz58uGd8vP1cWcP1IBrCLKA9VcbKIBquiC1lwll18crWKNZkz64ZkEUQ==}
+    engines: {node: '>=20'}
+
+  '@shikijs/engine-javascript@4.6.1':
+    resolution: {integrity: sha512-d7Vncc6tOchNie/VwtPpGZwQkG3JObZssJW0Hx9/0aPYYxmYCHznV5nwr8UkYOIDqBcPgAluLQyVlvPnJCSpaQ==}
     engines: {node: '>=20'}
 
   '@shikijs/engine-javascript@4.7.0':
     resolution: {integrity: sha512-FTtzvVU53h7uD1p+Tf4YUtFntBhUs0PstVkliFLwaJBahymgY/zNrFvM+myYLhWgfQjJC4qbRxqxX1AOY7gs9w==}
     engines: {node: '>=20'}
 
+  '@shikijs/engine-oniguruma@4.6.1':
+    resolution: {integrity: sha512-wunjYWBE9BPCWoGzS/kKFBJ9u0sX1a9nnxngZVXqvkF4/VwYwNmeBGxGKh329jNW6Y1U1B5mNyySedWVMPIPbA==}
+    engines: {node: '>=20'}
+
   '@shikijs/engine-oniguruma@4.7.0':
     resolution: {integrity: sha512-OFd7gZPL9q4LNJSVnLV8KsXtY73yRr4uaEdVA0mrkT0ZYldeLddm/pZJ5vX+W9cSSvSokmzcrayMrKvvfacvpA==}
     engines: {node: '>=20'}
 
+  '@shikijs/langs@4.6.1':
+    resolution: {integrity: sha512-i03/MF+GCF4BlafJuojpJEcq6oDXNSRJ3BECJbts/C+s/EZG7m/T76RVxzOZloiKgxLyEt4pmfOvXgl2fJno7Q==}
+    engines: {node: '>=20'}
+
   '@shikijs/langs@4.7.0':
     resolution: {integrity: sha512-MS2xZT7AIt7rT2CWCPEcamTnEt/rhOWs/gXUG2ZGJaZ3zJ1pJ5WkCj9t3AahePrgqoWa3Zrz2ck3GQTaBddkXw==}
+    engines: {node: '>=20'}
+
+  '@shikijs/primitive@4.6.1':
+    resolution: {integrity: sha512-iOKuil68JfiDNmdbPojpOCv0tuznlJVy2vQJv5RBrREw7mpQIedcvzMLjk+kWoHzIor80Xqq2BEv30QFnhc4fQ==}
     engines: {node: '>=20'}
 
   '@shikijs/primitive@4.7.0':
@@ -3048,6 +3068,10 @@ packages:
     resolution: {integrity: sha512-m1QoVz5fKxoqx3B9U2OjB1/CXbWh0lwc+f7TE71f5tkOs7sa33aZgZjIG0ARINpfOySgcGQBs0lKzqhaJHD6Cg==}
     engines: {node: '>=20'}
 
+  '@shikijs/themes@4.6.1':
+    resolution: {integrity: sha512-o2HwYlLvvxmVug8UGrCTrMhgRhNSya393fgH5gZR2KKthhAUCmTHmUdME/qIGtSKlmWCtyoi8CCTjtpFEdTJJA==}
+    engines: {node: '>=20'}
+
   '@shikijs/themes@4.7.0':
     resolution: {integrity: sha512-p9h0dbowWetA6MU+hmGD6MaP+cXxdeVYC6W/jXoyir6DNcd4kVg0RGiA0+fEcNeqpQMONCs0UoKhvuYCldZ4mA==}
     engines: {node: '>=20'}
@@ -3056,18 +3080,22 @@ packages:
     resolution: {integrity: sha512-zWEjIu4RIKnVtk/81wHmHMLT3KX4twsR8RyIyqQpdBAMv1UL2VzqW4T+GrRBhTaWmRhyrfEf8uNh7LTybrf3Fg==}
     engines: {node: '>=20'}
 
-  '@shikijs/twoslash@4.7.0':
-    resolution: {integrity: sha512-KCRAK9G27iW+33n3q4U4z8HDSWvdpdc75TiJlTriGngG3F5i5gNT/LsPnkmDxLkdVA0baY4moq5A2btW+dIs2A==}
+  '@shikijs/twoslash@4.6.1':
+    resolution: {integrity: sha512-eenETJslGxyMvJptUr8NstPeqXgYU59OgIvVdXrG33H5lqYKiFpaguFLvRSfIS+Uzxz1stLwBTeIx4w18jHFSQ==}
     engines: {node: '>=20'}
     peerDependencies:
       typescript: '>=5.5.0'
+
+  '@shikijs/types@4.6.1':
+    resolution: {integrity: sha512-0YTw9HSOBrPd+z8JzPr/z5HUWd8MqDDnud3zPtovcjtn+qxdEr03eWNRIN63PFDPZHfWeDEsi1J8r15LuENaPA==}
+    engines: {node: '>=20'}
 
   '@shikijs/types@4.7.0':
     resolution: {integrity: sha512-h5pChQb6WeJnEC6GmHArQdMTO95AO15pvBwz98Aafru6wcuik3AEC65VyIdImVEO628ctOyMQFdBkL+eHsicOg==}
     engines: {node: '>=20'}
 
-  '@shikijs/vitepress-twoslash@4.7.0':
-    resolution: {integrity: sha512-d8gxn/wE5smDj5ivpIJWQdKa6tHbuwpZV6II9mBkqc7LMNaliPgXFNwzQRFGSvw9565JXXxe/E+9SW0Qom1Hrg==}
+  '@shikijs/vitepress-twoslash@4.6.1':
+    resolution: {integrity: sha512-Eq0yGDRWGrrz/1H8W7ZI8/+MKSlfKnXHd1alnznBvFMkEKoRbrzbuZiSrupqxy7LfQAj0WCSdbhlZSnnFKoQ4A==}
     engines: {node: '>=20'}
 
   '@shikijs/vscode-textmate@10.1.0':
@@ -3483,11 +3511,11 @@ packages:
   '@vitest/utils@5.1.2':
     resolution: {integrity: sha512-SledZ6XVTrtJlEs3ecDbuFWddjmc4QFCs1biOOaLjZGn6EHRwZuTJxgRN8KjHEb6a79XRIEdH9BtbFFXVelQKQ==}
 
-  '@volar/language-core@2.4.35':
-    resolution: {integrity: sha512-mhwxnhBiDawIGKqb6jV2fuE51LdkzqKzfztXKhjpN8KmE1foHa7zi5yRGK/lpFXiXXKgIcUdKC/Jp8ze1g9qZw==}
+  '@volar/language-core@2.4.34':
+    resolution: {integrity: sha512-Em1hlNRBcOVei+aVKP0YA6XFDxdLItzhfPnGsGKVSqH1ReGzWxhRYbSHkwyFY9fXwU5YVGquVxclkaRnG+Z5Uw==}
 
-  '@volar/source-map@2.4.35':
-    resolution: {integrity: sha512-nu5HHN/pgQQfYAi7pKanGHva9Tp/k/uKSsHF5iMM1Z2NZLd6jUrZvqbYqoph7EHn4Tp/IENDDB++gGicyPxXiA==}
+  '@volar/source-map@2.4.34':
+    resolution: {integrity: sha512-UA2cdY/GcxSBxSHNKKKRRTxnMbjuLUdn0L5PIYEptWX+kJasHxxirnZa61UMuKINH4dWMP7JbdvrBaHehO0ZRw==}
 
   '@vue/compiler-core@3.5.48':
     resolution: {integrity: sha512-CmXQCSb3UJMwFzkKU1fHj6q/Ab36BsNwfSmeHF1L1DRNVGwkzOhVoIFtNb3oro0E24OoZWKp2mAe/LYi3wPFjg==}
@@ -3510,8 +3538,8 @@ packages:
   '@vue/devtools-shared@8.2.1':
     resolution: {integrity: sha512-Fkac7lUdGReh6pVOi3AYPRGe82LQqRmAfThW7RRligOAP0ZA/Z1z9XLHDM9dv34pV2HRc79DK8uKPeG2fLnA/g==}
 
-  '@vue/language-core@3.4.4':
-    resolution: {integrity: sha512-FOsM2fR/K2twyC29ZfMvAf2ldW7w5N+GX7pL7n4oyi9bJDvMC7HKLSBUq8CdKUPtcBnqlS4jC9dD1MPa0oGB2Q==}
+  '@vue/language-core@3.4.3':
+    resolution: {integrity: sha512-XfAZ1vbY5zdarKXVrgIqC8QzYsH6Trj9SH3lqEE/XOKx1YQNop26p5ylk8RatqMEhG1APzRX9luHc3dr3GDzfg==}
 
   '@vue/reactivity@3.5.48':
     resolution: {integrity: sha512-WRxdFLPq8nEx7/jMx69G36OE42K5eTqTYu/2j0Bq+CnaCnMWluWRrFTLCKzu5hVC/tTBwVvAElhR2weLnViY/g==}
@@ -3807,12 +3835,12 @@ packages:
   compute-scroll-into-view@3.2.2:
     resolution: {integrity: sha512-X+jf3y2j3TbtxA3fq3/kBNiSnD1QlIChiIQdAc2Yo1LtOc0yjO1TzgxWJf8PwtKPGgSvSfWUlVvrb7vGx1eYWA==}
 
-  conventional-changelog-angular@9.4.3:
-    resolution: {integrity: sha512-yaKEMA+mPsJRqR4qGz6gO8ZrmZkImmxe84S005XhDuQT1Y8laa6eFM8rpV0KnFSXRwleXVHGFVLeW6EL3MT8FA==}
+  conventional-changelog-angular@9.4.2:
+    resolution: {integrity: sha512-GqQSO787JLLgI8MMoJUbtTbFfdMUR7P6PUBg+p4fpcFmfWm/cMxcL4ELl6d2gRRu0dCRKri3WbVekEop27KaXQ==}
     engines: {node: '>=22'}
 
-  conventional-changelog-conventionalcommits@10.4.3:
-    resolution: {integrity: sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==}
+  conventional-changelog-conventionalcommits@10.4.2:
+    resolution: {integrity: sha512-kc3D84Ljlocr3NR2vvz0CNoaZAjHZq2T6dN61gsXB81jowO9nc1ucQr3xmVPnwfyfABWi3gf3eUbN0ZoF8/iHw==}
     engines: {node: '>=22'}
 
   conventional-commits-parser@7.1.6:
@@ -4419,8 +4447,8 @@ packages:
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
-  magic-string@1.5.2:
-    resolution: {integrity: sha512-2qRBu+k3e4ZLm5+37y3SCuyZTKnb0wu+yl31AHzCOS18Ys4KU4KRhcVb07LEGwiU7biGuHR1Bc6bWlovOUByaA==}
+  magic-string@1.5.1:
+    resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
 
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
@@ -4434,10 +4462,6 @@ packages:
 
   markdown-it@15.0.3:
     resolution: {integrity: sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==}
-    hasBin: true
-
-  markdown-it@15.2.0:
-    resolution: {integrity: sha512-VNZbudCJJe79woBxhGjMtsUuJ3tyh+G7hG0HQRv5QpXx0CgoprqUuGsgeFPF5SjDe1IREN5OchFqx9YWVLk3NQ==}
     hasBin: true
 
   markdown-table@3.1.0:
@@ -5085,6 +5109,10 @@ packages:
     resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
     engines: {node: '>= 0.4'}
 
+  shiki@4.6.1:
+    resolution: {integrity: sha512-5DTMpgkOtBExDcBueXJZ/KcJ9CJtmrlg43cRn/5NMpAHqVfArgwFWatKpG4aJw48t3lv+/8edZ/i/ieYpzaIRA==}
+    engines: {node: '>=20'}
+
   shiki@4.7.0:
     resolution: {integrity: sha512-qdBKhmB4e61aXnz7u+FG/JwE4qOhv6O+ebisrIxCyu0eCaH3yZGmm20lgUltIOeY+JKUPNXNs5vic2kyLwfexA==}
     engines: {node: '>=20'}
@@ -5262,16 +5290,16 @@ packages:
     resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
     hasBin: true
 
-  twoslash-protocol@0.3.10:
-    resolution: {integrity: sha512-kf6RxFndjNn/c6nTsvlb2S/1u9I1CbNaMBdGitxuxuH0eiMxbKXjfr+OTxV5RYtXHfsd3btz03jD7HjqSYarew==}
+  twoslash-protocol@0.3.9:
+    resolution: {integrity: sha512-9/iwp+CXOnjFMPQuPL5PkuRbZnDoNpBvtJCLs9t8kDYkL3YHujbvnHfZA1i5fApDftVEdBw+T/4F+dH5kIzpYQ==}
 
-  twoslash-vue@0.3.10:
-    resolution: {integrity: sha512-p/PWKLK6um7TxPxsFFyBBhYFw4s5YDFrAos7EhELAdTHp9SRbKsq7dp6VfQRU8DrCkhgwQNluTnb4s3cFOwlIQ==}
+  twoslash-vue@0.3.9:
+    resolution: {integrity: sha512-2zO1u4iPhZz9k7ysuDaJL1FUn4SHzm78ZF6/0Q4yFR2VP3NW0JwRpw/4cWqEM6ye3pDf8Zr9lVPBvsX4uK315A==}
     peerDependencies:
       typescript: ^5.5.0 || ^6.0.0 || ^7.0.0 || ^7.1.0-beta
 
-  twoslash@0.3.10:
-    resolution: {integrity: sha512-I+aVlvFe9WmiJnO19OIJ//1siPGUaepNZ896J6MfyradFU+BEiKTrdAt3R76w9kMb6M6FYqfGY88toegz/mtog==}
+  twoslash@0.3.9:
+    resolution: {integrity: sha512-rDclk+OtzuTX+tnea7DYLCkqGQ3eP0IyfD+kzUJ7t46X/NzlaxwrhecmEBNuSCuEn3V+n1PhcjUUQQ7gUJzX5Q==}
     peerDependencies:
       typescript: ^5.5.0 || ^6.0.0 || ^7.0.0 || ^7.1.0-beta
 
@@ -5702,7 +5730,7 @@ snapshots:
   '@commitlint/config-conventional@21.3.0':
     dependencies:
       '@commitlint/types': 21.3.0
-      conventional-changelog-conventionalcommits: 10.4.3
+      conventional-changelog-conventionalcommits: 10.4.2
 
   '@commitlint/config-validator@21.3.0':
     dependencies:
@@ -5752,7 +5780,7 @@ snapshots:
   '@commitlint/parse@21.3.0':
     dependencies:
       '@commitlint/types': 21.3.0
-      conventional-changelog-angular: 9.4.3
+      conventional-changelog-angular: 9.4.2
       conventional-commits-parser: 7.1.6
 
   '@commitlint/read@21.3.0(conventional-commits-parser@7.1.6)':
@@ -6152,20 +6180,20 @@ snapshots:
     transitivePeerDependencies:
       - '@effect/platform-node'
 
-  '@effected/plugin@0.18.0(@effect/tsgo@0.79.0)(@resvg/resvg-js@2.6.2)(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@types/node@26.6.12)(@types/react@19.3.4)(@vue/language-core@3.4.4)(effect@4.2.1)(tsdown@0.23.11)(tsx@4.23.16)(typescript@7.1.2)':
+  '@effected/plugin@0.18.0(@effect/tsgo@0.79.0)(@resvg/resvg-js@2.6.2)(@tsdown/css@0.23.11)(@types/node@26.6.12)(@types/react@19.3.4)(@vue/language-core@3.4.3)(effect@4.2.1)(tsx@4.23.16)(typescript@7.1.2)':
     dependencies:
       '@effect/tsgo': 0.79.0
       '@microsoft/api-extractor': 7.61.2(@types/node@26.6.12)
       '@microsoft/tsdoc': 0.17.1
       '@microsoft/tsdoc-config': 0.18.3
-      '@tsdown/exe': 0.23.11(@tsdown/css@0.23.11)(tsdown@0.23.11)(typescript@7.1.2)
+      '@tsdown/exe': 0.23.11(tsdown@0.23.11)
       '@types/node': 26.6.12
       ink: 8.0.0(@types/react@19.3.4)(react@19.3.1)
       jiti: 2.7.0
       react: 19.3.1
       rolldown: 1.5.1
-      rolldown-plugin-dts: 0.31.3(@vue/language-core@3.4.4)(rolldown@1.5.1)(typescript@7.1.2)
-      tsdown: 0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.4)(tsx@4.23.16)(typescript@7.1.2)
+      rolldown-plugin-dts: 0.31.3(@vue/language-core@3.4.3)(rolldown@1.5.1)(typescript@7.1.2)
+      tsdown: 0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.3)(tsx@4.23.16)(typescript@7.1.2)
       typescript: 7.1.2
     optionalDependencies:
       '@resvg/resvg-js': 2.6.2
@@ -6173,7 +6201,6 @@ snapshots:
     transitivePeerDependencies:
       - '@arethetypeswrong/core'
       - '@tsdown/css'
-      - '@tsdown/exe'
       - '@types/react'
       - '@vitejs/devtools'
       - '@volar/typescript'
@@ -6181,7 +6208,6 @@ snapshots:
       - '@yuku-toolchain/wasm'
       - publint
       - react-devtools-core
-      - tsdown
       - tsrs
       - tsx
       - unplugin-unused
@@ -7320,6 +7346,14 @@ snapshots:
       - redis
       - utf-8-validate
 
+  '@shikijs/core@4.6.1':
+    dependencies:
+      '@shikijs/primitive': 4.6.1
+      '@shikijs/types': 4.6.1
+      '@shikijs/vscode-textmate': 10.1.0
+      '@types/hast': 3.0.5
+      hast-util-to-html: 9.0.7
+
   '@shikijs/core@4.7.0':
     dependencies:
       '@shikijs/primitive': 4.7.0
@@ -7328,20 +7362,41 @@ snapshots:
       '@types/hast': 3.0.5
       hast-util-to-html: 9.0.7
 
+  '@shikijs/engine-javascript@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
+      '@shikijs/vscode-textmate': 10.1.0
+      oniguruma-to-es: 4.3.6
+
   '@shikijs/engine-javascript@4.7.0':
     dependencies:
       '@shikijs/types': 4.7.0
       '@shikijs/vscode-textmate': 10.1.0
       oniguruma-to-es: 4.3.6
 
+  '@shikijs/engine-oniguruma@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
+      '@shikijs/vscode-textmate': 10.1.0
+
   '@shikijs/engine-oniguruma@4.7.0':
     dependencies:
       '@shikijs/types': 4.7.0
       '@shikijs/vscode-textmate': 10.1.0
 
+  '@shikijs/langs@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
+
   '@shikijs/langs@4.7.0':
     dependencies:
       '@shikijs/types': 4.7.0
+
+  '@shikijs/primitive@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
+      '@shikijs/vscode-textmate': 10.1.0
+      '@types/hast': 3.0.5
 
   '@shikijs/primitive@4.7.0':
     dependencies:
@@ -7358,6 +7413,10 @@ snapshots:
       unified: 11.0.5
       unist-util-visit: 5.2.0
 
+  '@shikijs/themes@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
+
   '@shikijs/themes@4.7.0':
     dependencies:
       '@shikijs/types': 4.7.0
@@ -7367,63 +7426,39 @@ snapshots:
       '@shikijs/core': 4.7.0
       '@shikijs/types': 4.7.0
 
-  '@shikijs/twoslash@4.7.0(supports-color@8.1.1)(typescript@6.0.3)':
+  '@shikijs/twoslash@4.6.1(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
-      '@shikijs/core': 4.7.0
-      '@shikijs/types': 4.7.0
-      twoslash: 0.3.10(supports-color@8.1.1)(typescript@6.0.3)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
-  '@shikijs/twoslash@4.7.0(supports-color@8.1.1)(typescript@7.1.2)':
-    dependencies:
-      '@shikijs/core': 4.7.0
-      '@shikijs/types': 4.7.0
-      twoslash: 0.3.10(supports-color@8.1.1)(typescript@7.1.2)
+      '@shikijs/core': 4.6.1
+      '@shikijs/types': 4.6.1
+      twoslash: 0.3.9(supports-color@8.1.1)(typescript@7.1.2)
       typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
+
+  '@shikijs/types@4.6.1':
+    dependencies:
+      '@shikijs/vscode-textmate': 10.1.0
+      '@types/hast': 3.0.5
 
   '@shikijs/types@4.7.0':
     dependencies:
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
-  '@shikijs/vitepress-twoslash@4.7.0(supports-color@8.1.1)(typescript@6.0.3)':
+  '@shikijs/vitepress-twoslash@4.6.1(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
-      '@shikijs/twoslash': 4.7.0(supports-color@8.1.1)(typescript@6.0.3)
-      floating-vue: 5.4.0(vue@3.5.48(typescript@6.0.3))
-      lz-string-es: 1.0.0
-      magic-string: 1.5.2
-      markdown-it: 15.2.0
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
-      mdast-util-gfm: 3.1.0(supports-color@8.1.1)
-      mdast-util-to-hast: 13.2.2
-      ohash: 2.0.12
-      shiki: 4.7.0
-      twoslash: 0.3.10(supports-color@8.1.1)(typescript@6.0.3)
-      twoslash-vue: 0.3.10(supports-color@8.1.1)(typescript@6.0.3)
-      vue: 3.5.48(typescript@6.0.3)
-    transitivePeerDependencies:
-      - '@nuxt/kit'
-      - supports-color
-      - typescript
-
-  '@shikijs/vitepress-twoslash@4.7.0(supports-color@8.1.1)(typescript@7.1.2)':
-    dependencies:
-      '@shikijs/twoslash': 4.7.0(supports-color@8.1.1)(typescript@7.1.2)
+      '@shikijs/twoslash': 4.6.1(supports-color@8.1.1)(typescript@7.1.2)
       floating-vue: 5.4.0(vue@3.5.48(typescript@7.1.2))
       lz-string-es: 1.0.0
-      magic-string: 1.5.2
-      markdown-it: 15.2.0
+      magic-string: 1.5.1
+      markdown-it: 15.0.3
       mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
       mdast-util-gfm: 3.1.0(supports-color@8.1.1)
       mdast-util-to-hast: 13.2.2
       ohash: 2.0.12
-      shiki: 4.7.0
-      twoslash: 0.3.10(supports-color@8.1.1)(typescript@7.1.2)
-      twoslash-vue: 0.3.10(supports-color@8.1.1)(typescript@7.1.2)
+      shiki: 4.6.1
+      twoslash: 0.3.9(supports-color@8.1.1)(typescript@7.1.2)
+      twoslash-vue: 0.3.9(supports-color@8.1.1)(typescript@7.1.2)
       vue: 3.5.48(typescript@7.1.2)
     transitivePeerDependencies:
       - '@nuxt/kit'
@@ -7449,57 +7484,25 @@ snapshots:
 
   '@swc/helpers@0.5.24': {}
 
-  '@tsdown/css@0.23.11(@tsdown/exe@0.23.11)(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)(tsx@4.23.16)(typescript@6.0.3)(yaml@2.9.1)':
+  '@tsdown/css@0.23.11(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)(tsx@4.23.16)(yaml@2.9.1)':
     dependencies:
       lightningcss: 1.33.0
       postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.35)(tsx@4.23.16)(yaml@2.9.1)
       rolldown: 1.5.1
-      tsdown: 0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.4)(tsx@4.23.16)(typescript@6.0.3)
+      tsdown: 0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.3)(tsx@4.23.16)(typescript@7.1.2)
     optionalDependencies:
       postcss: 8.5.35
     transitivePeerDependencies:
-      - '@tsdown/exe'
       - jiti
       - tsx
-      - typescript
       - yaml
 
-  '@tsdown/css@0.23.11(@tsdown/exe@0.23.11)(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)(tsx@4.23.16)(typescript@7.1.2)(yaml@2.9.1)':
-    dependencies:
-      lightningcss: 1.33.0
-      postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.35)(tsx@4.23.16)(yaml@2.9.1)
-      rolldown: 1.5.1
-      tsdown: 0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.4)(tsx@4.23.16)(typescript@7.1.2)
-    optionalDependencies:
-      postcss: 8.5.35
-    transitivePeerDependencies:
-      - '@tsdown/exe'
-      - jiti
-      - tsx
-      - typescript
-      - yaml
-    optional: true
-
-  '@tsdown/exe@0.23.11(@tsdown/css@0.23.11)(tsdown@0.23.11)(typescript@6.0.3)':
+  '@tsdown/exe@0.23.11(tsdown@0.23.11)':
     dependencies:
       obug: 3.0.0
       tinyexec: 1.6.0
-      tsdown: 0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.4)(tsx@4.23.16)(typescript@6.0.3)
+      tsdown: 0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.3)(tsx@4.23.16)(typescript@7.1.2)
       verkit: 0.5.0
-    transitivePeerDependencies:
-      - '@tsdown/css'
-      - typescript
-    optional: true
-
-  '@tsdown/exe@0.23.11(@tsdown/css@0.23.11)(tsdown@0.23.11)(typescript@7.1.2)':
-    dependencies:
-      obug: 3.0.0
-      tinyexec: 1.6.0
-      tsdown: 0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.4)(tsx@4.23.16)(typescript@7.1.2)
-      verkit: 0.5.0
-    transitivePeerDependencies:
-      - '@tsdown/css'
-      - typescript
 
   '@turbo/darwin-64@2.11.17':
     optional: true
@@ -7655,13 +7658,6 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  '@typescript/vfs@1.6.6(supports-color@8.1.1)(typescript@6.0.3)':
-    dependencies:
-      debug: 4.4.3(supports-color@8.1.1)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
   '@typescript/vfs@1.6.6(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
@@ -7675,12 +7671,6 @@ snapshots:
     dependencies:
       react: 19.3.1
       unhead: 2.1.19
-
-  '@vitejs/plugin-vue@6.1.2(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vue@3.5.48(typescript@6.0.3))':
-    dependencies:
-      '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
-      vue: 3.5.48(typescript@6.0.3)
 
   '@vitejs/plugin-vue@6.1.2(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vue@3.5.48(typescript@7.1.2))':
     dependencies:
@@ -7872,7 +7862,7 @@ snapshots:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/istanbul-lib-coverage': 2.2.0
-      magic-string: 1.5.2
+      magic-string: 1.5.1
       rolldown: 1.5.1
 
   '@vitest/istanbul-lib-report@2.2.0':
@@ -7890,7 +7880,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
-      magic-string: 1.5.2
+      magic-string: 1.5.1
     optionalDependencies:
       vite: 8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
 
@@ -7906,11 +7896,11 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.1
 
-  '@volar/language-core@2.4.35':
+  '@volar/language-core@2.4.34':
     dependencies:
-      '@volar/source-map': 2.4.35
+      '@volar/source-map': 2.4.34
 
-  '@volar/source-map@2.4.35': {}
+  '@volar/source-map@2.4.34': {}
 
   '@vue/compiler-core@3.5.48':
     dependencies:
@@ -7955,13 +7945,12 @@ snapshots:
 
   '@vue/devtools-shared@8.2.1': {}
 
-  '@vue/language-core@3.4.4':
+  '@vue/language-core@3.4.3':
     dependencies:
-      '@volar/language-core': 2.4.35
+      '@volar/language-core': 2.4.34
       '@vue/compiler-dom': 3.5.48
       '@vue/shared': 3.5.48
       alien-signals: 3.2.1
-      entities: 7.0.1
       muggle-string: 0.4.1
       path-browserify: 1.0.1
       picomatch: 4.0.7
@@ -7990,28 +7979,12 @@ snapshots:
 
   '@vue/shared@3.5.48': {}
 
-  '@vueuse/core@15.1.0(vue@3.5.48(typescript@6.0.3))':
-    dependencies:
-      '@types/web-bluetooth': 0.0.22
-      '@vueuse/metadata': 15.1.0
-      '@vueuse/shared': 15.1.0(vue@3.5.48(typescript@6.0.3))
-      vue: 3.5.48(typescript@6.0.3)
-
   '@vueuse/core@15.1.0(vue@3.5.48(typescript@7.1.2))':
     dependencies:
       '@types/web-bluetooth': 0.0.22
       '@vueuse/metadata': 15.1.0
       '@vueuse/shared': 15.1.0(vue@3.5.48(typescript@7.1.2))
       vue: 3.5.48(typescript@7.1.2)
-
-  '@vueuse/integrations@15.1.0(focus-trap@8.2.6)(nprogress@0.2.0)(vue@3.5.48(typescript@6.0.3))':
-    dependencies:
-      '@vueuse/core': 15.1.0(vue@3.5.48(typescript@6.0.3))
-      '@vueuse/shared': 15.1.0(vue@3.5.48(typescript@6.0.3))
-      vue: 3.5.48(typescript@6.0.3)
-    optionalDependencies:
-      focus-trap: 8.2.6
-      nprogress: 0.2.0
 
   '@vueuse/integrations@15.1.0(focus-trap@8.2.6)(nprogress@0.2.0)(vue@3.5.48(typescript@7.1.2))':
     dependencies:
@@ -8023,10 +7996,6 @@ snapshots:
       nprogress: 0.2.0
 
   '@vueuse/metadata@15.1.0': {}
-
-  '@vueuse/shared@15.1.0(vue@3.5.48(typescript@6.0.3))':
-    dependencies:
-      vue: 3.5.48(typescript@6.0.3)
 
   '@vueuse/shared@15.1.0(vue@3.5.48(typescript@7.1.2))':
     dependencies:
@@ -8197,11 +8166,11 @@ snapshots:
 
   compute-scroll-into-view@3.2.2: {}
 
-  conventional-changelog-angular@9.4.3:
+  conventional-changelog-angular@9.4.2:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
-  conventional-changelog-conventionalcommits@10.4.3:
+  conventional-changelog-conventionalcommits@10.4.2:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
@@ -8431,11 +8400,6 @@ snapshots:
       to-regex-range: 5.0.1
 
   flexsearch@0.8.212: {}
-
-  floating-vue@5.4.0(vue@3.5.48(typescript@6.0.3)):
-    dependencies:
-      '@floating-ui/dom': 1.8.1
-      vue: 3.5.48(typescript@6.0.3)
 
   floating-vue@5.4.0(vue@3.5.48(typescript@7.1.2)):
     dependencies:
@@ -8825,7 +8789,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magic-string@1.5.2:
+  magic-string@1.5.1:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -8840,15 +8804,6 @@ snapshots:
   markdown-extensions@2.0.0: {}
 
   markdown-it@15.0.3:
-    dependencies:
-      argparse: 3.0.5
-      entities: 8.1.0
-      linkify-it: 6.1.2
-      mdurl: 2.1.0
-      punycode.js: 2.3.1
-      uc.micro: 3.0.0
-
-  markdown-it@15.2.0:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
@@ -9828,26 +9783,14 @@ snapshots:
 
   reusify@1.1.0: {}
 
-  rolldown-plugin-dts@0.31.3(@vue/language-core@3.4.4)(rolldown@1.5.1)(typescript@6.0.3):
+  rolldown-plugin-dts@0.31.3(@vue/language-core@3.4.3)(rolldown@1.5.1)(typescript@7.1.2):
     dependencies:
       get-tsconfig: 5.0.0-beta.7
       obug: 3.0.0
       rolldown: 1.5.1
       yuku: 0.30.2
     optionalDependencies:
-      '@vue/language-core': 3.4.4
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - '@yuku-toolchain/wasm'
-
-  rolldown-plugin-dts@0.31.3(@vue/language-core@3.4.4)(rolldown@1.5.1)(typescript@7.1.2):
-    dependencies:
-      get-tsconfig: 5.0.0-beta.7
-      obug: 3.0.0
-      rolldown: 1.5.1
-      yuku: 0.30.2
-    optionalDependencies:
-      '@vue/language-core': 3.4.4
+      '@vue/language-core': 3.4.3
       typescript: 7.1.2
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
@@ -9937,6 +9880,17 @@ snapshots:
   set-cookie-parser@2.7.3: {}
 
   shell-quote@1.12.0: {}
+
+  shiki@4.6.1:
+    dependencies:
+      '@shikijs/core': 4.6.1
+      '@shikijs/engine-javascript': 4.6.1
+      '@shikijs/engine-oniguruma': 4.6.1
+      '@shikijs/langs': 4.6.1
+      '@shikijs/themes': 4.6.1
+      '@shikijs/types': 4.6.1
+      '@shikijs/vscode-textmate': 10.1.0
+      '@types/hast': 3.0.5
 
   shiki@4.7.0:
     dependencies:
@@ -10045,7 +9999,7 @@ snapshots:
 
   trough@2.2.0: {}
 
-  tsdown@0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.4)(tsx@4.23.16)(typescript@6.0.3):
+  tsdown@0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.3)(tsx@4.23.16)(typescript@7.1.2):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -10055,43 +10009,15 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       rolldown: 1.5.1
-      rolldown-plugin-dts: 0.31.3(@vue/language-core@3.4.4)(rolldown@1.5.1)(typescript@6.0.3)
+      rolldown-plugin-dts: 0.31.3(@vue/language-core@3.4.3)(rolldown@1.5.1)(typescript@7.1.2)
       tinyexec: 1.6.0
       tinyglobby: 0.2.17
       tinyps: 0.5.2
       unconfig-core: 7.5.0
       verkit: 0.5.0
     optionalDependencies:
-      '@tsdown/css': 0.23.11(@tsdown/exe@0.23.11)(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)(tsx@4.23.16)(typescript@6.0.3)(yaml@2.9.1)
-      '@tsdown/exe': 0.23.11(@tsdown/css@0.23.11)(tsdown@0.23.11)(typescript@6.0.3)
-      tsx: 4.23.16
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - '@volar/typescript'
-      - '@vue/language-core'
-      - '@yuku-toolchain/wasm'
-      - tsrs
-      - vue-tsc
-
-  tsdown@0.23.11(@tsdown/css@0.23.11)(@tsdown/exe@0.23.11)(@vue/language-core@3.4.4)(tsx@4.23.16)(typescript@7.1.2):
-    dependencies:
-      cac: 7.1.1
-      defu: 6.1.7
-      empathic: 2.1.0
-      hookable: 6.1.2
-      import-without-cache: 0.4.1
-      obug: 3.0.0
-      picomatch: 4.0.7
-      rolldown: 1.5.1
-      rolldown-plugin-dts: 0.31.3(@vue/language-core@3.4.4)(rolldown@1.5.1)(typescript@7.1.2)
-      tinyexec: 1.6.0
-      tinyglobby: 0.2.17
-      tinyps: 0.5.2
-      unconfig-core: 7.5.0
-      verkit: 0.5.0
-    optionalDependencies:
-      '@tsdown/css': 0.23.11(@tsdown/exe@0.23.11)(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)(tsx@4.23.16)(typescript@7.1.2)(yaml@2.9.1)
-      '@tsdown/exe': 0.23.11(@tsdown/css@0.23.11)(tsdown@0.23.11)(typescript@7.1.2)
+      '@tsdown/css': 0.23.11(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)(tsx@4.23.16)(yaml@2.9.1)
+      '@tsdown/exe': 0.23.11(tsdown@0.23.11)
       tsx: 4.23.16
       typescript: 7.1.2
     transitivePeerDependencies:
@@ -10119,38 +10045,21 @@ snapshots:
       '@turbo/windows-64': 2.11.17
       '@turbo/windows-arm64': 2.11.17
 
-  twoslash-protocol@0.3.10: {}
+  twoslash-protocol@0.3.9: {}
 
-  twoslash-vue@0.3.10(supports-color@8.1.1)(typescript@6.0.3):
+  twoslash-vue@0.3.9(supports-color@8.1.1)(typescript@7.1.2):
     dependencies:
-      '@vue/language-core': 3.4.4
-      twoslash: 0.3.10(supports-color@8.1.1)(typescript@6.0.3)
-      twoslash-protocol: 0.3.10
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
-  twoslash-vue@0.3.10(supports-color@8.1.1)(typescript@7.1.2):
-    dependencies:
-      '@vue/language-core': 3.4.4
-      twoslash: 0.3.10(supports-color@8.1.1)(typescript@7.1.2)
-      twoslash-protocol: 0.3.10
+      '@vue/language-core': 3.4.3
+      twoslash: 0.3.9(supports-color@8.1.1)(typescript@7.1.2)
+      twoslash-protocol: 0.3.9
       typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
-  twoslash@0.3.10(supports-color@8.1.1)(typescript@6.0.3):
-    dependencies:
-      '@typescript/vfs': 1.6.6(supports-color@8.1.1)(typescript@6.0.3)
-      twoslash-protocol: 0.3.10
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
-  twoslash@0.3.10(supports-color@8.1.1)(typescript@7.1.2):
+  twoslash@0.3.9(supports-color@8.1.1)(typescript@7.1.2):
     dependencies:
       '@typescript/vfs': 1.6.6(supports-color@8.1.1)(typescript@7.1.2)
-      twoslash-protocol: 0.3.10
+      twoslash-protocol: 0.3.9
       typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
@@ -10284,53 +10193,6 @@ snapshots:
       tsx: 4.23.16
       yaml: 2.9.1
 
-  vitepress@2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(nprogress@0.2.0)(postcss@8.5.35)(tsx@4.23.16)(typescript@6.0.3)(yaml@2.9.1):
-    dependencies:
-      '@docsearch/css': 4.7.1
-      '@docsearch/js': 4.7.1
-      '@docsearch/sidepanel-js': 4.7.1
-      '@iconify-json/simple-icons': 1.2.107
-      '@shikijs/transformers': 4.7.0
-      '@types/markdown-it': 14.2.0
-      '@vitejs/plugin-vue': 6.1.2(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vue@3.5.48(typescript@6.0.3))
-      '@vue/devtools-api': 8.2.1
-      '@vue/shared': 3.5.48
-      '@vueuse/core': 15.1.0(vue@3.5.48(typescript@6.0.3))
-      '@vueuse/integrations': 15.1.0(focus-trap@8.2.6)(nprogress@0.2.0)(vue@3.5.48(typescript@6.0.3))
-      focus-trap: 8.2.6
-      mark.js: 8.11.1
-      minisearch: 7.2.0
-      shiki: 4.7.0
-      vite: 8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
-      vue: 3.5.48(typescript@6.0.3)
-    optionalDependencies:
-      postcss: 8.5.35
-    transitivePeerDependencies:
-      - '@types/node'
-      - '@vitejs/devtools'
-      - async-validator
-      - axios
-      - change-case
-      - drauu
-      - esbuild
-      - fuse.js
-      - idb-keyval
-      - jiti
-      - jwt-decode
-      - less
-      - nprogress
-      - qrcode
-      - sass
-      - sass-embedded
-      - sortablejs
-      - stylus
-      - sugarss
-      - terser
-      - tsx
-      - typescript
-      - universal-cookie
-      - yaml
-
   vitepress@2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(nprogress@0.2.0)(postcss@8.5.35)(tsx@4.23.16)(typescript@7.1.2)(yaml@2.9.1):
     dependencies:
       '@docsearch/css': 4.7.1
@@ -10385,7 +10247,7 @@ snapshots:
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
-      magic-string: 1.5.2
+      magic-string: 1.5.1
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
@@ -10413,16 +10275,6 @@ snapshots:
   vscode-languageserver@11.0.2:
     dependencies:
       vscode-languageserver-protocol: 3.18.7
-
-  vue@3.5.48(typescript@6.0.3):
-    dependencies:
-      '@vue/compiler-dom': 3.5.48
-      '@vue/compiler-sfc': 3.5.48
-      '@vue/runtime-dom': 3.5.48
-      '@vue/server-renderer': 3.5.48
-      '@vue/shared': 3.5.48
-    optionalDependencies:
-      typescript: 6.0.3
 
   vue@3.5.48(typescript@7.1.2):
     dependencies:
