@@ -1,5 +1,22 @@
 # @tsdoctor/pages
 
+## 0.6.13
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @tsdoctor/model | dependency | updated | 0.11.12 | 0.11.13 |
+| @effected/tsconfig-json | peerDependency | updated | ^0.32.0 | ^0.33.0 |
+
+[#521][#521]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#521]: https://github.com/spencerbeggs/tsdoctor/pull/521
+
 ## 0.6.12
 
 ### Dependencies

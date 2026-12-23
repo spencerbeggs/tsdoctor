@@ -1,5 +1,22 @@
 # @tsdoctor/model
 
+## 0.11.13
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @tsdoctor/vfs | dependency | updated | 0.8.10 | 0.8.11 |
+| @effected/tsconfig-json | peerDependency | updated | ^0.32.0 | ^0.33.0 |
+
+[#521][#521]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#521]: https://github.com/spencerbeggs/tsdoctor/pull/521
+
 ## 0.11.12
 
 ### Dependencies
