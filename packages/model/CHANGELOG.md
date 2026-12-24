@@ -1,5 +1,22 @@
 # @tsdoctor/model
 
+## 0.11.14
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/yaml | dependency | updated | 0.34.2 | 0.35.0 |
+| @effected/markdown | peerDependency | updated | ^0.44.0 | ^0.45.0 |
+
+[#524][#524]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#524]: https://github.com/spencerbeggs/tsdoctor/pull/524
+
 ## 0.11.13
 
 ### Dependencies

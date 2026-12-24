@@ -1,5 +1,34 @@
 # vitepress-plugin-api-extractor
 
+## 0.6.31
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/commands | dependency | updated | 0.30.0 | 0.30.1 |
+| @effected/config-file | dependency | updated | 0.45.0 | 0.46.0 |
+| @effected/github | dependency | updated | 0.45.0 | 0.46.0 |
+| @effected/markdown | dependency | updated | 0.44.0 | 0.45.0 |
+| @effected/npm | dependency | updated | 0.41.3 | 0.41.4 |
+| @effected/package-json | dependency | updated | 0.36.1 | 0.37.0 |
+| @effected/pnpm | dependency | updated | 0.9.3 | 0.10.0 |
+| @effected/xdg | dependency | updated | 0.38.0 | 0.39.0 |
+| @effected/yaml | dependency | updated | 0.34.2 | 0.35.0 |
+| @tsdoctor/bundle | dependency | updated | 0.10.13 | 0.10.14 |
+| @tsdoctor/model | dependency | updated | 0.11.13 | 0.11.14 |
+| @tsdoctor/pages | dependency | updated | 0.6.13 | 0.6.14 |
+| @tsdoctor/registry | dependency | updated | 0.8.14 | 0.8.15 |
+| @tsdoctor/seo | dependency | updated | 0.7.2 | 0.7.3 |
+
+[#524][#524]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#524]: https://github.com/spencerbeggs/tsdoctor/pull/524
+
 ## 0.6.30
 
 ### Dependencies
