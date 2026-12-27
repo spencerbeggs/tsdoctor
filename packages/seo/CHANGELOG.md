@@ -1,5 +1,17 @@
 # @tsdoctor/seo
 
+## 0.7.5
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/spdx | dependency | updated | 0.23.0 | 0.23.1 |
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
 ## 0.7.4
 
 ### Dependencies

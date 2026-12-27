@@ -1,5 +1,20 @@
 # @tsdoctor/registry
 
+## 0.8.17
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/files | dependency | updated | 0.18.0 | 0.18.1 |
+| @effected/package-json | dependency | updated | 0.38.0 | 0.38.1 |
+| @effected/semver | dependency | updated | 0.27.0 | 0.27.1 |
+| @tsdoctor/vfs | dependency | updated | 0.8.12 | 0.8.13 |
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
 ## 0.8.16
 
 ### Dependencies
