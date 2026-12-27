@@ -16,6 +16,13 @@ status: stable
 x-okfit-integrity:
   generated:
     body: d835e258f76ff00c
+  verified:
+    by: human:spencer
+    at: 2026-12-27T06:35:43Z
+    content: 3a44d4f5e4cf4c0b
+verified:
+  - by: human:spencer
+    at: 2026-12-27T06:35:43Z
 ---
 
 # Keep every adapter's full closure in `dependencies`
