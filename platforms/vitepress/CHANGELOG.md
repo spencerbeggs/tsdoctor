@@ -1,5 +1,23 @@
 # vitepress-plugin-api-extractor
 
+## 0.6.33
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @shikijs/twoslash | dependency | updated | ^4.6.1 | ^4.8.2 |
+| @tsdoctor/pages | dependency | updated | 0.6.15 | 0.6.16 |
+| shiki | dependency | updated | ^4.6.1 | ^4.8.2 |
+
+[#528][#528]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#528]: https://github.com/spencerbeggs/tsdoctor/pull/528
+
 ## 0.6.32
 
 ### Dependencies

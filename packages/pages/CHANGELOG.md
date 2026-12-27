@@ -1,5 +1,21 @@
 # @tsdoctor/pages
 
+## 0.6.16
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| prettier | dependency | updated | ^3.10.2 | ^3.10.3 |
+
+[#528][#528]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#528]: https://github.com/spencerbeggs/tsdoctor/pull/528
+
 ## 0.6.15
 
 ### Dependencies
