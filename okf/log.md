@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-27
+
+* Updated Keep every adapter's dependency closure whole
+
 ## 2026-12-23
 
 * Updated The tsdoctor monorepo workspace

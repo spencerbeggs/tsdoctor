@@ -4,7 +4,7 @@ title: Keep every adapter's dependency closure whole
 description: "Every platforms/* adapter declares the full @effected closure, pinned catalog:effected:exact, and every @tsdoctor/* core package it consumes in dependencies, never as peers; never prune an entry as unused without checking."
 generated:
   by: okfit/claude-code
-  at: 2026-11-12T02:59:11Z
+  at: 2026-12-27T06:34:35Z
 stale_after: 2026-12-23T00:00:00Z
 tags: [compat, release, deps]
 sources:
@@ -15,7 +15,7 @@ sources:
 status: stable
 x-okfit-integrity:
   generated:
-    body: 5b50f5261f1601d5
+    body: d835e258f76ff00c
 ---
 
 # Keep every adapter's full closure in `dependencies`
@@ -31,10 +31,10 @@ list the following as ordinary `dependencies`, never as `peerDependencies`:
   `../decisions/adapter-kit-closure-pins.md`). That covers public-surface
   peers, internal-only dependencies, and every kit package reached through
   a range (a regular dependency or a required peer) at any depth,
-  flattened: `commands`, `config-file`, `crypto`, `files`, `github`,
-  `github-references`, `glob`, `images`, `jsonc`, `jwt`, `kit`, `manifest`,
-  `markdown`, `npm`, `oidc`, `package-json`, `schema-org`, `semver`,
-  `source`, `spdx`, `store`, `tsconfig-json`, `walker`, `xdg` and `yaml`.
+  flattened. The names are not listed here, because every kit upgrade can
+  change them: each adapter's `package.json` holds the current set, and
+  `platforms/*/__test__/kit-closure-pins.test.ts` fails when a package is
+  missing. A new adapter copies that test along with the pins.
   Most of the transitive entries are there only to hold an upstream caret
   to the adapter's pinned version; `config-file` is `@effected/xdg`'s peer.
   Packages reached only through exact upstream pins
