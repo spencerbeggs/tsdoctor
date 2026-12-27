@@ -57,6 +57,7 @@
 		"@effected/source": "catalog:effected:exact",
 		"@effected/spdx": "catalog:effected:exact",
 		"@effected/store": "catalog:effected:exact",
+		"@effected/telemetry": "catalog:effected:exact",
 		"@effected/tsconfig-json": "catalog:effected:exact",
 		"@effected/walker": "catalog:effected:exact",
 		"@effected/xdg": "catalog:effected:exact",
