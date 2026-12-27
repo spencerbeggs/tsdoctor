@@ -1,5 +1,19 @@
 # @tsdoctor/bundle
 
+## 0.10.16
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/glob | dependency | updated | 0.28.0 | 0.28.1 |
+| @effected/images | dependency | updated | 0.14.0 | 0.14.1 |
+| @effected/walker | dependency | updated | 0.41.0 | 0.41.1 |
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
 ## 0.10.15
 
 ### Dependencies
